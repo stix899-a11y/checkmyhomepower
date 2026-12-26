@@ -35,26 +35,28 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="eyebrow">Buying Guides</span>
+    <section class="g-hero">
+      <span class="pill">GB SI 2026/848 · Zero tracking</span>
       <h1>Plain-English buying notes for UK homes</h1>
-      <p class="lead">Who each type of kit suits, what to check before buying, and where the rules differ. Free checks first; deeper templates in the planned pack.</p>
-      <nav aria-label="On this page" style="margin-top:1rem; font-size:0.9rem;">
-        <a href="#buying-matrix">Buying matrix</a> ·
-        <a href="#reviewer-checks">Reviewer checks</a> ·
-        <a href="#regulatory-log">Regulatory log</a> ·
-        <a href="#specs-solar">Solar specs</a> ·
-        <a href="#specs-power">Power station specs</a> ·
-        <a href="#specs-climate">Climate specs</a> ·
-        <a href="#prebuy-checklist">Pre-buy checklist</a>
+      <p>Who each type of kit suits, what to check before buying, and where the rules differ. Free checks first; deeper templates in the planned pack.</p>
+      <nav class="g-jumps" aria-label="On this page">
+        <a href="#matrix">Matrix</a>
+        <a href="#rules">Rules</a>
+        <a href="#specs">Specs</a>
+        <a href="#checklist">Checklist</a>
       </nav>
     </section>
 
-    <!-- 1. Buying Guide Matrix -->
-    <section id="buying-matrix" class="card">
-      <h2>Buying Guide Matrix</h2>
-      <p>Who each option usually suits, tenure notes, and evergreen price-band placeholders. Always confirm current prices and your tenancy or lease.</p>
+    <section class="g-stats" aria-label="Key figures">
+      <div class="g-stat"><strong>800W AC</strong><span>GB microgenerator ceiling</span></div>
+      <div class="g-stat"><strong>0 cookies</strong><span>Static, privacy-first</span></div>
+      <div class="g-stat"><strong>£4.99 pack</strong><span>Planned Phase 2 templates</span></div>
+    </section>
 
+    <!-- Matrix -->
+    <section id="matrix" class="card">
+      <h2>Buying guide matrix</h2>
+      <p>Who each option usually suits, tenure notes, and evergreen price-band placeholders. Always confirm current prices and your tenancy or lease.</p>
       <!-- AFFILIATE_PLACEHOLDERS (not live hrefs):
            REPLACE_WITH_AFFILIATE_URL_POWER_STATION
            REPLACE_WITH_AFFILIATE_URL_DEHUMIDIFIER
@@ -64,131 +66,181 @@
         <strong>Affiliate disclosure:</strong> When live links are added, some may earn a small commission at no extra cost to you. This does not affect the free checks. Specs &amp; register checked: Dec 2026.
       </p>
 
-      <div style="overflow-x:auto; margin-top:1rem;">
-        <table style="width:100%; border-collapse:collapse; font-size:0.9rem;">
+      <div class="g-table-wrap">
+        <table class="g-table">
           <thead>
-            <tr style="background:#0F766E; color:#fff;">
-              <th style="padding:0.6rem; text-align:left;">Kit</th>
-              <th style="padding:0.6rem; text-align:left;">Usually suits</th>
-              <th style="padding:0.6rem; text-align:left;">Tenure notes</th>
-              <th style="padding:0.6rem; text-align:left;">Price band (placeholder)</th>
+            <tr>
+              <th>Kit</th>
+              <th>Usually suits</th>
+              <th>Tenure notes</th>
+              <th>Price band</th>
             </tr>
           </thead>
           <tbody>
-            <tr style="border-bottom:1px solid #e2e8e6;">
-              <td style="padding:0.6rem; vertical-align:top;"><strong>Plug-in / balcony solar</strong></td>
-              <td style="padding:0.6rem; vertical-align:top;">Homeowners or tenants with a suitable balcony/socket who want a modest daytime contribution. Not a full backup solution.</td>
-              <td style="padding:0.6rem; vertical-align:top;">Council/social tenants and private renters usually need written consent. Freeholders/leaseholders should check the lease. Not for timber balconies, combustible cladding or fire-remediation buildings.</td>
-              <td style="padding:0.6rem; vertical-align:top;">Typical range £200–£450<br><a href="#specs-solar">View compliance &amp; specs</a></td>
-            </tr>
-            <tr style="border-bottom:1px solid #e2e8e6; background:#fafafa;">
-              <td style="padding:0.6rem; vertical-align:top;"><strong>Backup power stations</strong></td>
-              <td style="padding:0.6rem; vertical-align:top;">Anyone wanting temporary backup for fridge, lights, router and phone chargers during a power cut. Standalone plug-in appliance.</td>
-              <td style="padding:0.6rem; vertical-align:top;">Usually lowest tenancy friction for council, social and private tenants. Rarely needs landlord permission if fully portable and removable.</td>
-              <td style="padding:0.6rem; vertical-align:top;">Typical range £300–£450<br><a href="#specs-power">View compliance &amp; specs</a></td>
+            <tr>
+              <td><strong>Plug-in / balcony solar</strong></td>
+              <td>Homeowners or tenants with a suitable balcony/socket who want a modest daytime contribution. Not a full backup solution.</td>
+              <td>Council/social tenants and private renters usually need written consent. Freeholders/leaseholders should check the lease. Not for timber balconies, combustible cladding or fire-remediation buildings.</td>
+              <td>Typical range £200–£450<br><a href="#specs-solar">View compliance &amp; specs</a></td>
             </tr>
             <tr>
-              <td style="padding:0.6rem; vertical-align:top;"><strong>Dehumidifiers &amp; portable AC</strong></td>
-              <td style="padding:0.6rem; vertical-align:top;">Homes with condensation/damp or summer overheating. Compressor for heated rooms; desiccant for cold unheated spaces. Portable AC needs a sealed exhaust.</td>
-              <td style="padding:0.6rem; vertical-align:top;">Freestanding units rarely need consent. Confirm ventilation or drain options before buying, especially in rented flats.</td>
-              <td style="padding:0.6rem; vertical-align:top;">Typical range £120–£250<br><a href="#specs-climate">View compliance &amp; specs</a></td>
+              <td><strong>Backup power stations</strong></td>
+              <td>Anyone wanting temporary backup for fridge, lights, router and phone chargers during a power cut. Standalone plug-in appliance.</td>
+              <td>Usually lowest tenancy friction for council, social and private tenants. Rarely needs landlord permission if fully portable and removable.</td>
+              <td>Typical range £300–£450<br><a href="#specs-power">View compliance &amp; specs</a></td>
+            </tr>
+            <tr>
+              <td><strong>Dehumidifiers &amp; portable AC</strong></td>
+              <td>Homes with condensation/damp or summer overheating. Compressor for heated rooms; desiccant for cold unheated spaces. Portable AC needs a sealed exhaust.</td>
+              <td>Freestanding units rarely need consent. Confirm ventilation or drain options before buying, especially in rented flats.</td>
+              <td>Typical range £120–£250<br><a href="#specs-climate">View compliance &amp; specs</a></td>
             </tr>
           </tbody>
         </table>
       </div>
+
+      <div class="g-cards-mobile">
+        <article class="g-mcard">
+          <h3>Plug-in / balcony solar</h3>
+          <p><strong>Suits:</strong> Modest daytime contribution. Not full backup.</p>
+          <p><strong>Tenure:</strong> Written consent usually needed for renters. Not for timber balconies or fire-remediation buildings.</p>
+          <p><strong>Band:</strong> £200–£450</p>
+          <a class="btn" href="#specs-solar">View compliance &amp; specs</a>
+        </article>
+        <article class="g-mcard">
+          <h3>Backup power stations</h3>
+          <p><strong>Suits:</strong> Temporary backup for fridge, lights, router and chargers.</p>
+          <p><strong>Tenure:</strong> Lowest friction if fully portable and removable.</p>
+          <p><strong>Band:</strong> £300–£450</p>
+          <a class="btn" href="#specs-power">View compliance &amp; specs</a>
+        </article>
+        <article class="g-mcard">
+          <h3>Dehumidifiers &amp; portable AC</h3>
+          <p><strong>Suits:</strong> Condensation or summer overheating. Match compressor vs desiccant.</p>
+          <p><strong>Tenure:</strong> Freestanding units rarely need consent. Confirm vent/drain.</p>
+          <p><strong>Band:</strong> £120–£250</p>
+          <a class="btn" href="#specs-climate">View compliance &amp; specs</a>
+        </article>
+      </div>
       <p style="margin-top:0.8rem; font-size:0.85rem; color:#64748B;">Price bands are evergreen placeholders only. Verify exact SKU &amp; live price once affiliate links go live. Battery-storage backup stations that import power for later supply sit outside the SI 2026/848 plug-in solar route.</p>
     </section>
 
-    <!-- 2. What Affiliate Reviewers & UK Buyers Check First -->
-    <section id="reviewer-checks" class="card">
-      <h2>What Affiliate Reviewers &amp; UK Buyers Check First</h2>
-      <ul class="checklist">
-        <li><strong>Model-code verification:</strong> Confirm the exact model code on the manufacturer site and (for plug-in solar) on the ENA Connect Direct Live Device Register. “Compliant” status matters.</li>
-        <li><strong>Honest trade-offs:</strong> Note what the kit does not do (e.g. a portable power station is not whole-home backup; plug-in solar is not blackout protection).</li>
-        <li><strong>No overclaimed savings:</strong> Avoid promising specific bill reductions or payback periods. Output varies with weather, orientation and usage.</li>
-        <li><strong>Clear ad labelling:</strong> Affiliate or sponsored content should be labelled upfront in a CAP/ASA-style way so readers know the relationship before they click.</li>
-        <li><strong>Battery storage vs plug-in solar:</strong> Devices designed to import electricity to store for later supply sit outside SI 2026/848. Keep them clearly separate from plug-in solar microgenerators.</li>
-      </ul>
-    </section>
+    <!-- Rules: reviewer checks + regulatory -->
+    <section id="rules" class="card">
+      <h2>What affiliate reviewers &amp; UK buyers check first</h2>
+      <div class="g-tiles">
+        <div class="g-tile"><strong>Model-code verification</strong><span>Confirm the exact model code, and for plug-in solar that status is Compliant on the ENA register.</span></div>
+        <div class="g-tile"><strong>Honest trade-offs</strong><span>State what the kit does not do — a power station is not whole-home backup; plug-in solar is not blackout protection.</span></div>
+        <div class="g-tile"><strong>No overclaimed savings</strong><span>Avoid promising specific bill cuts or payback. Output varies with weather, orientation and usage.</span></div>
+        <div class="g-tile"><strong>Clear ad labelling</strong><span>Label affiliate or sponsored content upfront in a CAP/ASA-style way so the relationship is clear before a click.</span></div>
+      </div>
 
-    <!-- 3. GB Plug-In Solar Regulatory & Register Log -->
-    <section id="regulatory-log" class="card">
-      <h2>GB Plug-In Solar Regulatory &amp; Register Log</h2>
+      <h2 style="margin-top:1.4rem;">GB plug-in solar regulatory &amp; register log</h2>
       <p style="font-size:0.9rem; color:#64748B;">Dated stamp: 26 December 2026. Always verify the latest official sources before buying or installing.</p>
-
-      <h3 style="margin-top:1rem; font-size:1.05rem;">SI 2026/848</h3>
-      <ul class="checklist">
-        <li>In force 27 August 2026.</li>
-        <li>Up to 800W AC microgenerator; up to 2,000W DC.</li>
-        <li>Interim Product Specification v2 published 16 July 2026.</li>
-        <li>Excludes systems designed to import electricity to store for later supply (battery-storage backup is separate).</li>
-        <li>Applies in England, Wales and Scotland. Northern Ireland has separate rules.</li>
-      </ul>
-      <p style="margin:0.6rem 0;"><a href="https://www.legislation.gov.uk/uksi/2026/848" rel="noopener">Official SI 2026/848 text (legislation.gov.uk)</a></p>
-
-      <h3 style="margin-top:1.2rem; font-size:1.05rem;">ENA Connect Direct Live Device Register</h3>
-      <ul class="checklist">
-        <li>Verify the exact model code and that status is Compliant before buying.</li>
-        <li>Not for timber balconies, combustible cladding, or buildings under fire remediation.</li>
-        <li>Connect directly to a suitable socket; do not use extension leads.</li>
-        <li>Landlord or freeholder consent is usually required for tenants and leaseholders.</li>
-        <li>28-day G98 DNO notification applies.</li>
-      </ul>
-      <p style="margin:0.6rem 0;"><a href="https://www.energynetworks.org/operating-the-networks/connecting-to-the-networks/connect-direct" rel="noopener">ENA Connect Direct information</a></p>
-      <p style="margin:0.4rem 0; font-size:0.9rem; color:#4b5d56;">Indicative guidance only — always confirm with a qualified electrician and your DNO.</p>
+      <div class="g-split">
+        <div class="g-panel">
+          <h3>In force / official links</h3>
+          <ul class="checklist">
+            <li>SI 2026/848 in force 27 August 2026.</li>
+            <li>Up to 800W AC microgenerator; up to 2,000W DC.</li>
+            <li>Interim Product Specification v2 published 16 July 2026.</li>
+            <li>Applies in England, Wales and Scotland. Northern Ireland has separate rules.</li>
+            <li>28-day G98 DNO notification; direct socket only; landlord/freeholder consent for tenants.</li>
+          </ul>
+          <p style="margin:0.6rem 0 0;"><a href="https://www.legislation.gov.uk/uksi/2026/848" rel="noopener">Official SI 2026/848 text</a></p>
+          <p style="margin:0.4rem 0 0;"><a href="https://www.energynetworks.org/operating-the-networks/connecting-to-the-networks/connect-direct" rel="noopener">ENA Connect Direct information</a></p>
+          <p style="margin:0.5rem 0 0; font-size:0.85rem; color:#4b5d56;">Indicative guidance only — always confirm with a qualified electrician and your DNO.</p>
+        </div>
+        <div class="g-warn">
+          <strong>Hard exclusions</strong>
+          <ul>
+            <li>No extension leads, travel adaptors or daisy-chaining.</li>
+            <li>No timber balconies, combustible cladding or buildings under fire remediation.</li>
+            <li>Battery storage that imports power for later supply is excluded from SI 2026/848.</li>
+            <li>Do not rely on brand name alone — check exact model code and Compliant status.</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <!-- Specs: Plug-in solar -->
-    <section id="specs-solar" class="card">
-      <h2>Plug-in / balcony solar — compliance &amp; specs</h2>
-      <p style="font-size:0.9rem; color:#64748B;">Specs &amp; register checked: Dec 2026. Verify exact SKU &amp; live price once affiliate links go live.</p>
-      <ul class="checklist">
-        <li>GB only (England, Scotland, Wales; Northern Ireland separate) under SI 2026/848 (in force 27 Aug 2026) &amp; Interim Product Specification v2.</li>
-        <li>Max 800W/800VA AC output; no battery storage included in the plug-in solar route.</li>
-        <li>Must check exact kit model &amp; “Compliant” status under Type “Plug-in Solar” on ENA Connect Direct (do not rely on brand name alone).</li>
-        <li>Direct BS 1363 socket only (no extension leads, travel adaptors, or daisy-chaining), modern RCD/RCBO consumer unit, 28-day G98 DNO notification, one kit per household, no timber balconies/combustible cladding/fire remediation, landlord/freeholder consent for renters.</li>
-        <li>Popular UK names/retailers to verify by SKU (examples only, not endorsements): UKSOL, Octopus Energy, Argos, Screwfix, Currys, EcoFlow, Perlight.</li>
-      </ul>
+    <!-- Specs -->
+    <section id="specs">
+      <article id="specs-solar" class="g-spec teal">
+        <h2>Plug-in / balcony solar</h2>
+        <div class="g-chips">
+          <span class="g-chip">Max 800W AC</span>
+          <span class="g-chip">GB only</span>
+          <span class="g-chip">Direct socket</span>
+          <span class="g-chip">G98 notification</span>
+        </div>
+        <ul class="checklist">
+          <li>Under SI 2026/848 (in force 27 Aug 2026) &amp; Interim Product Specification v2. No battery storage in this route.</li>
+          <li>Check exact kit model &amp; “Compliant” status under Type “Plug-in Solar” on ENA Connect Direct.</li>
+          <li>Modern RCD/RCBO consumer unit, one kit per household, landlord/freeholder consent for renters.</li>
+          <li>Names to verify by SKU (examples only): UKSOL, Octopus Energy, Argos, Screwfix, Currys, EcoFlow, Perlight.</li>
+        </ul>
+        <p class="g-stamp">Checked: Dec 2026. Verify exact SKU &amp; live price once affiliate links go live.</p>
+      </article>
+
+      <article id="specs-power" class="g-spec teal">
+        <h2>Portable power station</h2>
+        <div class="g-chips">
+          <span class="g-chip">Standalone backup</span>
+          <span class="g-chip">LiFePO4 preferred</span>
+          <span class="g-chip">Not SI 2026/848</span>
+        </div>
+        <ul class="checklist">
+          <li>Separate from plug-in solar: off-grid/outage backup, not grid-feeding microgeneration.</li>
+          <li>Check continuous vs surge AC watts, cycle life, solar MPPT input limits, and UPS/pass-through behaviour.</li>
+          <li>Usually lowest tenancy friction for renters if fully portable and removable.</li>
+        </ul>
+        <p class="g-stamp">Checked: Dec 2026. Verify exact SKU &amp; live price once affiliate links go live.</p>
+      </article>
+
+      <article id="specs-climate" class="g-spec amber">
+        <h2>Dehumidifier &amp; portable AC</h2>
+        <div class="g-chips">
+          <span class="g-chip">Compressor vs desiccant</span>
+          <span class="g-chip">Sealed exhaust for AC</span>
+          <span class="g-chip">BS 1363 plug</span>
+        </div>
+        <ul class="checklist">
+          <li>Separate from solar/grid rules. Check L/day at stated temp/RH, tank vs continuous drain, and dBA noise.</li>
+          <li>Compressor suits heated rooms; desiccant keeps working in cold garages, lofts and unheated spaces.</li>
+          <li>Portable AC only cools effectively with a sealed exhaust hose to a window.</li>
+        </ul>
+        <p class="g-stamp">Checked: Dec 2026. Verify exact SKU &amp; live price once affiliate links go live.</p>
+      </article>
     </section>
 
-    <!-- Specs: Portable power station -->
-    <section id="specs-power" class="card">
-      <h2>Portable power station — compliance &amp; specs</h2>
-      <p style="font-size:0.9rem; color:#64748B;">Specs &amp; register checked: Dec 2026. Verify exact SKU &amp; live price once affiliate links go live.</p>
-      <ul class="checklist">
-        <li>Explicitly separate from SI 2026/848 plug-in solar: standalone off-grid/outage backup, not grid-feeding microgeneration.</li>
-        <li>Key specs to check: continuous vs. surge AC watts, LiFePO4 chemistry &amp; cycle life, solar MPPT input limits, UPS/pass-through behaviour.</li>
-        <li>Usually lowest tenancy friction for renters if fully portable and removable. Confirm continuous wattage covers your essential loads.</li>
-      </ul>
-    </section>
+    <!-- Checklist -->
+    <section id="checklist" class="card">
+      <h2>Pre-buy checklist</h2>
+      <div class="g-steps">
+        <div class="g-step">
+          <span class="g-num">01</span>
+          <p><strong>Check tenure.</strong> Run the free <a href="backup.html">backup</a> or <a href="climate.html">climate</a> check. Note if you own, privately rent, or are a council/social tenant.</p>
+        </div>
+        <div class="g-step">
+          <span class="g-num">02</span>
+          <p><strong>Size needs.</strong> Use the backup form for watts and hours, or the climate form for room size and venting. Everything stays in your browser.</p>
+        </div>
+        <div class="g-step">
+          <span class="g-num">03</span>
+          <p><strong>Pick the right kit.</strong> Portable station for temporary backup; compliant plug-in solar only if SI 2026/848 and register conditions are met; match dehumidifier type to temperature.</p>
+        </div>
+        <div class="g-step">
+          <span class="g-num">04</span>
+          <p><strong>Prepare any note.</strong> If you rent, the planned £4.99 pack includes ready-to-send letter templates for private and council tenants.</p>
+        </div>
+      </div>
 
-    <!-- Specs: Dehumidifier & climate -->
-    <section id="specs-climate" class="card">
-      <h2>Dehumidifier &amp; climate gear — compliance &amp; specs</h2>
-      <p style="font-size:0.9rem; color:#64748B;">Specs &amp; register checked: Dec 2026. Verify exact SKU &amp; live price once affiliate links go live.</p>
-      <ul class="checklist">
-        <li>Separate from solar/grid rules; BS 1363 fused plug safety applies.</li>
-        <li>Key specs to check: L/day extraction rating at stated temp/RH, tank vs. continuous drain, dBA noise, compressor (colder/utility spaces) vs. desiccant (cooler rooms), and running-cost check against current UK electricity tariff rates.</li>
-        <li>Portable AC only cools effectively with a sealed exhaust hose to a window.</li>
-      </ul>
-    </section>
-
-    <!-- 4. Pre-Buy Checklist & Pack Bridge -->
-    <section id="prebuy-checklist" class="card">
-      <h2>Pre-Buy Checklist &amp; Pack Bridge</h2>
-      <ol class="checklist" style="padding-left:1.2rem;">
-        <li><strong>Check your tenure and constraints.</strong> Run the free <a href="backup.html">Backup &amp; Solar check</a> or <a href="climate.html">Damp &amp; AC check</a> first. Note whether you own, privately rent, or are a council/social tenant.</li>
-        <li><strong>Size essential loads or room needs.</strong> Use the backup form for wattage and hours, or the climate form for room size and venting options. Everything stays in your browser.</li>
-        <li><strong>Confirm the right technology.</strong> Portable power station for temporary backup; compliant plug-in solar only if SI 2026/848 and register conditions are met; compressor vs desiccant dehumidifier depending on temperature; portable AC only with a sealed exhaust.</li>
-        <li><strong>Prepare any permission note.</strong> If you rent, the planned £4.99 pack includes ready-to-send letter templates for private and council/housing-association tenants.</li>
-      </ol>
-
-      <div id="pack-promo" style="background:#F8FAFC; border:1px solid #E2E8F0; border-left:4px solid #0F766E; border-radius:12px; padding:1.2rem 1.4rem; margin:1.5rem 0;">
+      <div class="g-pack">
         <span class="eyebrow">Coming soon — Phase 2</span>
-        <h3 style="margin:0.4rem 0 0.6rem;">Home Power &amp; Damp Approval Pack — £4.99</h3>
-        <p>Ready-to-send permission letters, battery sizing worksheets, and UK decision trees. One-off, no subscription, no tracking.</p>
+        <h3 style="margin:0.4rem 0 0.4rem;">Home Power &amp; Damp Approval Pack — £4.99</h3>
+        <p style="margin:0;">Ready-to-send permission letters, battery sizing worksheets, and UK decision trees. One-off, no subscription, no tracking.</p>
         <!-- STRIPE_PLACEHOLDER: REPLACE_WITH_STRIPE_PAYMENT_LINK -->
-        <p style="margin-top:0.8rem;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches</a></p>
+        <p style="margin:0.7rem 0 0;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches</a></p>
       </div>
     </section>
   </main>
