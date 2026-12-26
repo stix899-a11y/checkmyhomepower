@@ -42,12 +42,25 @@ a { color: var(--accent-dark); }
 .nav-wrap {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 0.9rem 1.25rem;
+  padding: 0.75rem 1.25rem 0.5rem;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.header-top {
+  display: flex;
   justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 1rem;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
   gap: 0.75rem;
+  flex-wrap: wrap;
 }
 
 .brand {
@@ -60,10 +73,30 @@ a { color: var(--accent-dark); }
   gap: 0.5rem;
 }
 
+.tagline {
+  font-size: 12.5px;
+  color: #64748B;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.uk-badge {
+  font-size: 11px;
+  color: #475569;
+  background: #f1f5f4;
+  border: 1px solid #e2e8e6;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .nav-links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
+  width: 100%;
+  justify-content: flex-start;
 }
 
 .nav-links a {
@@ -81,12 +114,16 @@ a { color: var(--accent-dark); }
   color: var(--accent-dark);
 }
 
-/* Mobile navigation: stack cleanly */
+/* Mobile: keep top row from wrapping badly, stack if needed */
 @media (max-width: 720px) {
-  .nav-wrap {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 0.75rem 1rem;
+  .header-top {
+    flex-wrap: wrap;
+  }
+  .header-left {
+    flex: 1 1 auto;
+  }
+  .tagline {
+    display: none; /* hide tagline on very narrow screens to avoid wrap */
   }
   .nav-links {
     width: 100%;
