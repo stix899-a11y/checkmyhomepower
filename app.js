@@ -18,6 +18,18 @@
     `;
   }
 
+  // Wattage presets for backup form
+  const loadInput = el("load-watts");
+  if (loadInput) {
+    document.querySelectorAll(".preset").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const add = Number(btn.getAttribute("data-watts") || 0);
+        const current = Number(loadInput.value || 0);
+        loadInput.value = Math.min(6000, current + add);
+      });
+    });
+  }
+
   // Backup / power-cut checker
   const backupForm = el("backup-form");
   if (backupForm) {
@@ -30,14 +42,15 @@
       const neededWh = Math.round(load * hours * 1.15);
 
       const points = [
-        `Estimated usable storage target (with 15% inverter overhead): ~${neededWh} Wh.`,
+        `Estimated usable storage target (with ~10–15% inverter overhead): ~${neededWh} Wh.`,
+        "Fridges, boilers and pumps have higher startup surges than their running watts — check the inverter’s continuous and peak ratings.",
         tenure === "rented"
           ? "As a renter, prioritise portable LiFePO4 power stations over hardwired transfer switches."
           : "Confirm earthing arrangement (TN-C-S / PME vs TT) before any whole-home changeover."
       ];
 
       if (solar === "plugin") {
-        points.push("UK plug-in balcony/patio solar kits require careful check of circuit rules and anti-islanding behaviour during outages.");
+        points.push("UK plug-in balcony/patio solar kits sit in a stricter area involving BS 7671 and possible DNO/G98 notification. Check your tenancy and seek competent electrical advice.");
       }
 
       const ok = tenure !== "unknown" && load <= 2500;
