@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Damp &amp; Portable AC Check — Check My Home Power</title>
+  <meta name="description" content="Check UK dehumidifier types and portable air conditioning constraints.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Check My Home Power</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="backup.html">Backup &amp; Solar</a>
+        <a href="climate.html" aria-current="page">Damp &amp; AC</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Climate Kit</span>
+      <h1>Dehumidifier &amp; portable AC check</h1>
+      <p class="lead">Avoid wasted spend on units that struggle in cold UK garages or unsealed summer rooms.</p>
+
+      <form id="climate-form">
+        <div class="form-grid">
+          <label>
+            Primary goal
+            <select id="climate-issue">
+              <option value="damp">Condensation / damp control</option>
+              <option value="heat">Summer overheating / AC</option>
+            </select>
+          </label>
+
+          <label>
+            Space size
+            <select id="room-size">
+              <option value="small">Single bedroom / box room</option>
+              <option value="medium">Lounge / home office</option>
+              <option value="large">Open-plan / large area</option>
+            </select>
+          </label>
+
+          <label>
+            Window / venting option
+            <select id="window-vent">
+              <option value="seal">Sliding/casement seal kit possible</option>
+              <option value="drain">Continuous drain / gravity route</option>
+              <option value="none">No venting option</option>
+            </select>
+          </label>
+        </div>
+
+        <div style="margin-top: 1rem;">
+          <button class="btn" type="submit">Check fit</button>
+        </div>
+      </form>
+
+      <div id="climate-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>checkmyhomepower.co.uk</span>
+    <a href="index.html">Back to overview</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
