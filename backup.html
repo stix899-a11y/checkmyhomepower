@@ -43,7 +43,14 @@
             </select>
           </label>
           <label>Essential load (watts)
-            <input id="load-watts" type="number" min="50" max="6000" step="50" value="400">
+            <input id="load-watts" type="number" min="50" max="6000" step="10" value="400">
+            <div class="preset-chips" style="margin-top:0.5rem; display:flex; flex-wrap:wrap; gap:0.4rem;">
+              <button type="button" class="preset" data-watts="30" style="font-size:0.85rem; padding:0.3rem 0.6rem; border-radius:999px; border:1px solid #0f766e; background:#e6f4f1; color:#115e59; cursor:pointer;">Wi-Fi + phone (+30W)</button>
+              <button type="button" class="preset" data-watts="150" style="font-size:0.85rem; padding:0.3rem 0.6rem; border-radius:999px; border:1px solid #0f766e; background:#e6f4f1; color:#115e59; cursor:pointer;">Fridge-freezer (+150W)</button>
+              <button type="button" class="preset" data-watts="120" style="font-size:0.85rem; padding:0.3rem 0.6rem; border-radius:999px; border:1px solid #0f766e; background:#e6f4f1; color:#115e59; cursor:pointer;">Boiler + controls (+120W)</button>
+              <button type="button" class="preset" data-watts="200" style="font-size:0.85rem; padding:0.3rem 0.6rem; border-radius:999px; border:1px solid #0f766e; background:#e6f4f1; color:#115e59; cursor:pointer;">Home office (+200W)</button>
+              <button type="button" class="preset" data-watts="40" style="font-size:0.85rem; padding:0.3rem 0.6rem; border-radius:999px; border:1px solid #0f766e; background:#e6f4f1; color:#115e59; cursor:pointer;">Lighting / lamps (+40W)</button>
+            </div>
           </label>
           <label>Target outage duration (hours)
             <input id="outage-hours" type="number" min="1" max="72" step="1" value="4">
@@ -64,7 +71,7 @@
       <div id="backup-result" aria-live="polite"></div>
 
       <div class="diagram">
-        <svg viewBox="0 0 520 160" width="520" height="160" role="img" aria-label="Battery to inverter to loads flow">
+        <svg viewBox="0 0 520 160" width="520" height="160" role="img" aria-label="Battery to inverter to loads flow during a power cut">
           <!-- Battery icon -->
           <g transform="translate(20,45)">
             <rect x="0" y="8" width="48" height="32" rx="5" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
@@ -72,6 +79,7 @@
             <path d="M12 20 h8 M12 28 h12 M12 36 h6" stroke="#0f766e" stroke-width="1.5"/>
             <text x="6" y="55" font-size="9" fill="#115e59" font-family="system-ui,sans-serif" text-anchor="middle">Battery</text>
           </g>
+          <!-- Arrow Battery → Inverter -->
           <polygon points="90,65 108,52 108,78" fill="#0f766e"/>
           <!-- Inverter icon -->
           <g transform="translate(125,40)">
@@ -80,6 +88,7 @@
             <circle cx="29" cy="32" r="4" fill="#e6f4f1" stroke="#0f766e"/>
             <text x="29" y="62" font-size="9" fill="#115e59" font-family="system-ui,sans-serif" text-anchor="middle">Inverter</text>
           </g>
+          <!-- Arrow Inverter → Loads -->
           <polygon points="200,65 218,52 218,78" fill="#0f766e"/>
           <!-- Loads icon -->
           <g transform="translate(235,45)">
@@ -89,9 +98,10 @@
             <path d="M10 26 h30" stroke="#0f766e" stroke-width="1.5"/>
             <text x="25" y="52" font-size="9" fill="#115e59" font-family="system-ui,sans-serif" text-anchor="middle">Loads</text>
           </g>
-          <text x="20" y="130" font-size="11" fill="#4b5d56" font-family="system-ui,sans-serif">Confirm earthing (PME / TN-C-S or TT) before any whole-home changeover — BS 7671.</text>
+          <text x="20" y="115" font-size="11" fill="#4b5d56" font-family="system-ui,sans-serif">Confirm earthing (PME / TN-C-S or TT) before any whole-home changeover — BS 7671.</text>
+          <text x="20" y="132" font-size="11" fill="#4b5d56" font-family="system-ui,sans-serif">PME systems need special care during islanding—always ask a qualified electrician.</text>
         </svg>
-        <p class="diagram-caption">Portable power stations avoid most fixed-wiring issues for renters. Hardwired changeover needs competent design and usually DNO awareness.</p>
+        <p class="diagram-caption">Power flow during a power cut. Portable power stations avoid most fixed-wiring issues for renters. Hardwired changeover needs competent design and usually DNO awareness.</p>
       </div>
     </section>
 
