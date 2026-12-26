@@ -35,25 +35,35 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="eyebrow">Privacy Notice</span>
+    <section class="g-hero">
+      <span class="pill">Privacy · Zero cookies</span>
       <h1>How checkmyhomepower.co.uk handles data</h1>
-      <p class="lead">Phase 1 is a static site on GitHub Pages. No user accounts, no backend database, no cookies, no analytics scripts and no checkout.</p>
+      <p>Phase 1 is a static site on GitHub Pages. No user accounts, no backend database, no cookies, no analytics scripts and no checkout.</p>
+    </section>
+
+    <section class="g-stats" aria-label="Privacy facts">
+      <div class="g-stat"><strong>0 cookies</strong><span>No tracking scripts</span></div>
+      <div class="g-stat"><strong>In-browser</strong><span>Calculator inputs never leave your device</span></div>
+      <div class="g-stat"><strong>No accounts</strong><span>No checkout in Phase 1</span></div>
     </section>
 
     <section class="card">
       <h2>What is processed</h2>
-      <ul class="checklist">
-        <li><strong>Calculator inputs:</strong> Wattage, hours, room size and tenure stay entirely in your browser and are never sent to a server we operate.</li>
-        <li><strong>Hosting logs:</strong> GitHub Pages may process standard connection metadata (IP address, requested page) to serve the site and enforce TLS.</li>
-        <li><strong>Zero cookies:</strong> This site sets no first-party or third-party cookies and loads no tracking or advertising scripts.</li>
-        <li><strong>Guidance disclaimer:</strong> All estimates are informational only and do not replace electrical inspection, landlord consent, manufacturer instructions or professional advice.</li>
-      </ul>
+      <div class="g-tiles">
+        <div class="g-tile"><strong>Calculator inputs</strong><span>Wattage, hours, room size and tenure stay entirely in your browser and are never sent to a server we operate.</span></div>
+        <div class="g-tile"><strong>Hosting logs</strong><span>GitHub Pages may process standard connection metadata (IP address, requested page) to serve the site and enforce TLS.</span></div>
+        <div class="g-tile"><strong>Zero cookies</strong><span>This site sets no first-party or third-party cookies and loads no tracking or advertising scripts.</span></div>
+        <div class="g-tile"><strong>Guidance only</strong><span>All estimates are informational and do not replace electrical inspection, landlord consent, manufacturer instructions or professional advice.</span></div>
+      </div>
     </section>
 
-    <section id="pack-promo" style="background:#F8FAFC; border:1px solid #E2E8F0; border-left:4px solid #0F766E; border-radius:12px; padding:0.9rem 1.1rem; margin:1.2rem 0; font-size:0.95rem;">
-      💡 Complete Approval & Setup Pack — £4.99 (Phase 2): Ready-to-send tenant permission letters, battery sizing worksheets, and UK decision trees. <a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches · no tracking</a>
-    </section>
+    <div id="pack-promo" class="g-pack">
+      <span class="eyebrow">Coming soon — Phase 2</span>
+      <h3 style="margin:0.4rem 0 0.4rem;">Complete Approval &amp; Setup Pack — £4.99</h3>
+      <p style="margin:0;">Ready-to-send tenant permission letters, battery sizing worksheets, and UK decision trees.</p>
+      <!-- STRIPE_PLACEHOLDER: REPLACE_WITH_STRIPE_PAYMENT_LINK -->
+      <p style="margin:0.7rem 0 0;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches · no tracking</a></p>
+    </div>
   </main>
 
   <footer class="site-footer">

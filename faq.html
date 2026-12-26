@@ -35,45 +35,53 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="eyebrow">FAQ</span>
+    <section class="g-hero">
+      <span class="pill">FAQ · Zero tracking</span>
       <h1>Common questions</h1>
-      <p class="lead">Straight answers on our free checks, UK rules, and what we do—and don't—cover.</p>
+      <p>Straight answers on our free checks, UK rules, and what we do—and don't—cover.</p>
+    </section>
+
+    <section class="g-stats" aria-label="Key facts">
+      <div class="g-stat"><strong>0 cookies</strong><span>Calculations stay in your browser</span></div>
+      <div class="g-stat"><strong>Informational</strong><span>Not a formal sign-off</span></div>
+      <div class="g-stat"><strong>£4.99 pack</strong><span>Planned Phase 2 templates</span></div>
     </section>
 
     <section class="card">
-      <h2>Are the results official or certified?</h2>
-      <p>No. Everything is informational only. It does not replace a qualified electrician, a formal electrical installation condition report, landlord consent or a DNO application.</p>
+      <h2>Answers</h2>
+      <details open>
+        <summary>Are the results official or certified?</summary>
+        <div><p style="margin:0;">No. Everything is informational only. It does not replace a qualified electrician, a formal electrical installation condition report, landlord consent or a DNO application.</p></div>
+      </details>
+      <details>
+        <summary>Do you store my answers?</summary>
+        <div><p style="margin:0;">No. The calculators run entirely in your browser. Nothing is sent to a server we operate.</p></div>
+      </details>
+      <details>
+        <summary>I rent — can I still use backup or solar?</summary>
+        <div><p style="margin:0;">Portable power stations are standalone plug-in appliances and rarely require landlord permission. Plug-in/balcony solar sits in a stricter area involving BS 7671 and possible DNO notification — check your tenancy and seek competent advice.</p></div>
+      </details>
+      <details>
+        <summary>What is PME / TN-C-S and why does it matter?</summary>
+        <div><p style="margin:0;">Most UK homes use protective multiple earthing (PME). Connecting generation or whole-home backup incorrectly can create safety issues with neutral currents. Portable units avoid most of these problems for temporary use.</p></div>
+      </details>
+      <details>
+        <summary>Why does a normal dehumidifier stop working in a cold garage?</summary>
+        <div><p style="margin:0;">Most standard compressor dehumidifiers lose efficiency below roughly 12–15°C because their coils can frost up in unheated UK garages, lofts, and spare rooms. Desiccant units cost more to run but keep pulling moisture reliably in cold spaces.</p></div>
+      </details>
+      <details>
+        <summary>When is the £4.99 pack available?</summary>
+        <div><p style="margin:0;">It is still in development (Phase 2). When ready it will be clearly labelled. You can <a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">get notified</a> using the link below.</p></div>
+      </details>
     </section>
 
-    <section class="card">
-      <h2>Do you store my answers?</h2>
-      <p>No. The calculators run entirely in your browser. Nothing is sent to a server we operate.</p>
-    </section>
-
-    <section class="card">
-      <h2>I rent — can I still use backup or solar?</h2>
-      <p>Portable power stations are standalone plug-in appliances and rarely require landlord permission. Plug-in/balcony solar sits in a stricter area involving BS 7671 and possible DNO notification — check your tenancy and seek competent advice.</p>
-    </section>
-
-    <section class="card">
-      <h2>What is PME / TN-C-S and why does it matter?</h2>
-      <p>Most UK homes use protective multiple earthing (PME). Connecting generation or whole-home backup incorrectly can create safety issues with neutral currents. Portable units avoid most of these problems for temporary use.</p>
-    </section>
-
-    <section class="card">
-      <h2>Why does a normal dehumidifier stop working in a cold garage?</h2>
-      <p>Most standard compressor dehumidifiers lose efficiency below roughly 12–15°C because their coils can frost up in unheated UK garages, lofts, and spare rooms. Desiccant units cost more to run but keep pulling moisture reliably in cold spaces.</p>
-    </section>
-
-    <section class="card">
-      <h2>When is the £4.99 pack available?</h2>
-      <p>It is still in development (Phase 2). When ready it will be clearly labelled. You can <a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">get notified</a> using the link below.</p>
-    </section>
-
-    <section id="pack-promo" style="background:#F8FAFC; border:1px solid #E2E8F0; border-left:4px solid #0F766E; border-radius:12px; padding:0.9rem 1.1rem; margin:1.2rem 0; font-size:0.95rem;">
-      💡 Complete Approval & Setup Pack — £4.99 (Phase 2): Ready-to-send tenant permission letters, battery sizing worksheets, and UK decision trees. <a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches · no tracking</a>
-    </section>
+    <div id="pack-promo" class="g-pack">
+      <span class="eyebrow">Coming soon — Phase 2</span>
+      <h3 style="margin:0.4rem 0 0.4rem;">Complete Approval &amp; Setup Pack — £4.99</h3>
+      <p style="margin:0;">Ready-to-send tenant permission letters, battery sizing worksheets, and UK decision trees.</p>
+      <!-- STRIPE_PLACEHOLDER: REPLACE_WITH_STRIPE_PAYMENT_LINK -->
+      <p style="margin:0.7rem 0 0;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches · no tracking</a></p>
+    </div>
   </main>
 
   <footer class="site-footer">

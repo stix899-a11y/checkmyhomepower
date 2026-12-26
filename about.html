@@ -34,30 +34,42 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="eyebrow">About</span>
+    <section class="g-hero">
+      <span class="pill">About · Independent</span>
       <h1>Independent checks for British homes</h1>
-      <p class="lead">We built Check My Home Power because most energy advice assumes you own the property, have a freehold, and can call an electrician tomorrow. Reality for many UK households is different.</p>
+      <p>We built Check My Home Power because most energy advice assumes you own the property, have a freehold, and can call an electrician tomorrow. Reality for many UK households is different.</p>
     </section>
 
     <section class="card">
       <h2>What we do</h2>
-      <p>Provide fast, local (in-browser) compatibility checks for portable backup power, plug-in solar, dehumidifiers and portable air conditioning. We highlight tenure constraints, earthing considerations under BS 7671 thinking, and practical UK rules so you avoid expensive mistakes.</p>
+      <div class="g-tiles">
+        <div class="g-tile"><strong>In-browser checks</strong><span>Fast compatibility checks for portable backup, plug-in solar, dehumidifiers and portable AC.</span></div>
+        <div class="g-tile"><strong>Tenure-aware</strong><span>We flag constraints for renters and leaseholders before you spend.</span></div>
+        <div class="g-tile"><strong>BS 7671 thinking</strong><span>Earthing and DNO notes in plain English so you know when to call a competent person.</span></div>
+        <div class="g-tile"><strong>Avoid mismatches</strong><span>Highlight practical UK rules so you avoid buying kit that does not fit the space or tenancy.</span></div>
+      </div>
     </section>
 
     <section class="card">
       <h2>What we don’t do</h2>
-      <ul class="checklist">
-        <li>We do not sell electricity, gas or hardware.</li>
-        <li>We do not process payments or track you with cookies.</li>
-        <li>We do not replace a qualified electrician or formal DNO applications.</li>
-        <li>All results are informational estimates only.</li>
-      </ul>
+      <div class="g-warn">
+        <strong>Clear limits</strong>
+        <ul>
+          <li>We do not sell electricity, gas or hardware.</li>
+          <li>We do not process payments or track you with cookies.</li>
+          <li>We do not replace a qualified electrician or formal DNO applications.</li>
+          <li>All results are informational estimates only.</li>
+        </ul>
+      </div>
     </section>
 
-    <section id="pack-promo" style="background:#F8FAFC; border:1px solid #E2E8F0; border-left:4px solid #0F766E; border-radius:12px; padding:0.9rem 1.1rem; margin:1.2rem 0; font-size:0.95rem;">
-      💡 Complete Approval & Setup Pack — £4.99 (Phase 2): Ready-to-send tenant permission letters, battery sizing worksheets, and UK decision trees. <a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches · no tracking</a>
-    </section>
+    <div id="pack-promo" class="g-pack">
+      <span class="eyebrow">Coming soon — Phase 2</span>
+      <h3 style="margin:0.4rem 0 0.4rem;">Complete Approval &amp; Setup Pack — £4.99</h3>
+      <p style="margin:0;">Ready-to-send tenant permission letters, battery sizing worksheets, and UK decision trees.</p>
+      <!-- STRIPE_PLACEHOLDER: REPLACE_WITH_STRIPE_PAYMENT_LINK -->
+      <p style="margin:0.7rem 0 0;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when it launches · no tracking</a></p>
+    </div>
   </main>
 
   <footer class="site-footer">
