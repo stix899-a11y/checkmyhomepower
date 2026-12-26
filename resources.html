@@ -59,6 +59,61 @@
       </div>
     </article>
 
+    <section id="templates" class="card">
+      <h2>Permission &amp; letter templates</h2>
+      <p>Plain-text starting points you can copy or download. Edit the bracketed fields. These are not formal legal or electrical sign-off.</p>
+
+      <h3>Private landlord consent</h3>
+      <textarea id="tpl-landlord" rows="8" style="width:100%; font-family:inherit; font-size:0.9rem; padding:0.6rem; border:1px solid #d4ded9; border-radius:8px;">[DATE]
+
+Dear [LANDLORD / AGENT NAME],
+
+I am writing about [PROPERTY ADDRESS]. I would like written consent to use a standalone, portable, plug-in appliance ([UNIT MODEL / SPEC], for example a LiFePO4 power station or domestic dehumidifier).
+
+The unit requires zero drilling, zero hardwiring and zero permanent alteration to the electrical installation. It plugs into a normal BS 1363 socket and can be removed when I leave.
+
+Please confirm if you are content for me to use it. I am happy to provide the product specification.
+
+Yours sincerely,
+[TENANT NAME]</textarea>
+      <p style="margin:0.5rem 0 1rem;">
+        <button type="button" class="btn" data-copy="tpl-landlord">Copy</button>
+        <button type="button" class="btn btn-secondary" data-download="tpl-landlord" data-filename="private-landlord-consent.txt">Download .txt</button>
+      </p>
+
+      <h3>Council / housing-association consent</h3>
+      <textarea id="tpl-council" rows="8" style="width:100%; font-family:inherit; font-size:0.9rem; padding:0.6rem; border:1px solid #d4ded9; border-radius:8px;">[DATE]
+
+Dear [HOUSING OFFICER / LANDLORD NAME],
+
+I am a tenant at [PROPERTY ADDRESS]. I am requesting written permission to use a freestanding, portable, plug-in appliance ([UNIT MODEL / SPEC]).
+
+It is not a fixed installation. It does not alter the consumer unit, wiring, or building fabric. It will be used only while I occupy the property and can be removed at the end of the tenancy.
+
+Please let me know what information you need in order to consider this.
+
+Yours sincerely,
+[TENANT NAME]</textarea>
+      <p style="margin:0.5rem 0 1rem;">
+        <button type="button" class="btn" data-copy="tpl-council">Copy</button>
+        <button type="button" class="btn btn-secondary" data-download="tpl-council" data-filename="council-consent.txt">Download .txt</button>
+      </p>
+
+      <h3>DNO G98 notification notes</h3>
+      <textarea id="tpl-g98" rows="8" style="width:100%; font-family:inherit; font-size:0.9rem; padding:0.6rem; border:1px solid #d4ded9; border-radius:8px;">G98 notification notes (indicative only)
+
+- Applies to small-scale generation that connects to the distribution network, including compliant plug-in solar under SI 2026/848 (in force 27 Aug 2026, up to 800W AC, GB only).
+- Check the exact model code and Compliant status on the ENA Connect Direct Live Device Register before notifying.
+- Notify your DNO within 28 days. Use a direct BS 1363 socket only — no extension leads.
+- Not for timber balconies, combustible cladding, or buildings under fire remediation.
+- Battery storage that imports power for later supply sits outside the SI 2026/848 plug-in solar route and is not a G98 microgenerator.
+- Always confirm the current process with your DNO and a qualified electrician.</textarea>
+      <p style="margin:0.5rem 0 0;">
+        <button type="button" class="btn" data-copy="tpl-g98">Copy</button>
+        <button type="button" class="btn btn-secondary" data-download="tpl-g98" data-filename="g98-notification-notes.txt">Download .txt</button>
+      </p>
+    </section>
+
     <article class="g-spec teal">
       <h2>Tenure, renting and leasehold</h2>
       <img src="assets/workspaceartifactslandlord-positivelandlord-tenant-outside.jpg" alt="Landlord and tenant discussing permission outside a typical UK terraced home" style="width:100%; max-width:480px; border-radius:8px; margin:0.6rem 0; aspect-ratio:16/9; object-fit:cover;">
@@ -96,10 +151,9 @@
     </article>
 
     <div id="pack-promo" class="g-pack">
-      <span class="eyebrow">Coming soon — Phase 2</span>
-      <h3 style="margin:0.4rem 0 0.4rem;">Get your landlord or council on board — £4.99</h3>
-      <img src="assets/natural-candid-photo-3.jpg" alt="Landlord and tenant reviewing a Permission to Let form at a dining table" style="width:100%; max-width:480px; border-radius:8px; margin:0.6rem 0; aspect-ratio:16/9; object-fit:cover;">
-      <p style="margin:0;">Ready-to-send permission letter templates written specifically for council tenants, housing associations, and private renters.</p>
+      <span class="eyebrow">Phase 2 — coming soon</span>
+      <h3 style="margin:0.4rem 0 0.4rem;">Home Power &amp; Damp Approval Pack — £4.99</h3>
+      <p style="margin:0;">No PDF pack is in the repository yet. The planned pack will add printable worksheets and decision trees. Until then, use the free checks and the letter templates above.</p>
       <!-- STRIPE_PLACEHOLDER: REPLACE_WITH_STRIPE_PAYMENT_LINK -->
       <p style="margin:0.7rem 0 0;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when Phase 2 launches (one-off £4.99 · no tracking)</a></p>
     </div>
@@ -109,5 +163,7 @@
     <span>checkmyhomepower.co.uk</span>
     <a href="index.html">Home</a>
   </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
