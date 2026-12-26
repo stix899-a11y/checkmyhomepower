@@ -15,6 +15,7 @@
         <a href="index.html">Home</a>
         <a href="backup.html">Backup &amp; Solar</a>
         <a href="climate.html" aria-current="page">Damp &amp; AC</a>
+        <a href="guides.html">Guides</a>
         <a href="privacy.html">Privacy</a>
       </nav>
     </div>
@@ -28,25 +29,20 @@
 
       <form id="climate-form">
         <div class="form-grid">
-          <label>
-            Primary goal
+          <label>Primary goal
             <select id="climate-issue">
               <option value="damp">Condensation / damp control</option>
               <option value="heat">Summer overheating / AC</option>
             </select>
           </label>
-
-          <label>
-            Space size
+          <label>Space size
             <select id="room-size">
               <option value="small">Single bedroom / box room</option>
               <option value="medium">Lounge / home office</option>
               <option value="large">Open-plan / large area</option>
             </select>
           </label>
-
-          <label>
-            Window / venting option
+          <label>Window / venting option
             <select id="window-vent">
               <option value="seal">Sliding/casement seal kit possible</option>
               <option value="drain">Continuous drain / gravity route</option>
@@ -54,13 +50,33 @@
             </select>
           </label>
         </div>
-
         <div style="margin-top: 1rem;">
           <button class="btn" type="submit">Check fit</button>
         </div>
       </form>
 
       <div id="climate-result" aria-live="polite"></div>
+
+      <div class="diagram">
+        <svg viewBox="0 0 420 130" width="420" height="130" role="img" aria-label="Compressor versus desiccant dehumidifier with venting note">
+          <rect x="30" y="30" width="90" height="60" rx="4" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+          <text x="45" y="55" font-size="11" fill="#115e59" font-family="system-ui,sans-serif">Compressor</text>
+          <text x="50" y="70" font-size="9" fill="#4b5d56">Warmer rooms</text>
+          <rect x="160" y="30" width="90" height="60" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+          <text x="175" y="55" font-size="11" fill="#115e59" font-family="system-ui,sans-serif">Desiccant</text>
+          <text x="175" y="70" font-size="9" fill="#4b5d56">Cold UK spaces</text>
+          <path d="M280 60 L340 60" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow)"/>
+          <text x="290" y="50" font-size="10" fill="#115e59">Vent / exhaust</text>
+          <rect x="340" y="40" width="60" height="40" rx="3" fill="#f6f8f7" stroke="#0f766e"/>
+          <text x="350" y="65" font-size="9" fill="#115e59">Outside</text>
+          <defs>
+            <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+              <polygon points="0 0, 6 3, 0 6" fill="#0f766e"/>
+            </marker>
+          </defs>
+        </svg>
+        <p class="diagram-caption">Desiccant units handle cold unheated rooms better. Portable AC needs a real exhaust path—single-hose designs pull warm outdoor air back in.</p>
+      </div>
     </section>
   </main>
 

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Check My Home Power — UK Energy &amp; Climate Compatibility</title>
-  <meta name="description" content="Free UK compatibility checks for power-cut backup, plug-in solar, dehumidifiers, and portable air conditioning.">
+  <title>Check My Home Power — UK Energy & Climate Compatibility</title>
+  <meta name="description" content="Free UK compatibility checks for power-cut backup, plug-in solar, dehumidifiers and portable air conditioning. Independent, plain-English guidance for British homes.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,36 +15,78 @@
         <a href="index.html" aria-current="page">Home</a>
         <a href="backup.html">Backup &amp; Solar</a>
         <a href="climate.html">Damp &amp; AC</a>
+        <a href="guides.html">Guides</a>
         <a href="privacy.html">Privacy</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="eyebrow">UK Phase 1 Checker</span>
-      <h1>Check if home power or climate kit fits your property</h1>
-      <p class="lead">Fast, plain-English compatibility checks for UK homes—no sign-up, no accounts, and no sales pitch.</p>
+    <section class="hero hero-with-visual">
+      <div>
+        <span class="eyebrow">Independent UK Energy Checker</span>
+        <h1>Does the kit fit your British home?</h1>
+        <p class="lead">Plain-English compatibility checks for power-cut backup, plug-in solar, dehumidifiers and portable AC. No accounts, no cookies, no sales pitch — practical advice aligned with BS 7671 thinking.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 280 160" width="280" height="160" role="img" aria-label="UK home with solar, battery storage and grid">
+          <rect x="40" y="50" width="120" height="70" rx="4" fill="#e6f4f1" stroke="#0f766e" stroke-width="2"/>
+          <polygon points="40,50 100,20 160,50" fill="#0f766e"/>
+          <rect x="70" y="75" width="20" height="30" fill="#115e59"/>
+          <rect x="110" y="80" width="25" height="20" fill="#ffffff" stroke="#0f766e"/>
+          <rect x="180" y="60" width="40" height="50" rx="3" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+          <text x="190" y="88" font-size="10" fill="#115e59" font-family="system-ui,sans-serif">Batt</text>
+          <line x1="160" y1="85" x2="180" y2="85" stroke="#0f766e" stroke-width="2"/>
+          <circle cx="230" cy="40" r="12" fill="#f6f8f7" stroke="#0f766e"/>
+          <text x="222" y="44" font-size="9" fill="#115e59">Grid</text>
+          <line x1="218" y1="40" x2="200" y2="60" stroke="#0f766e" stroke-dasharray="3 2"/>
+        </svg>
+      </div>
     </section>
 
     <section class="grid-3">
       <article class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="14" width="32" height="22" rx="2"/><path d="M16 14V10h16v4"/><path d="M18 28h4m4 0h4"/></svg>
+        </div>
         <h2>Power-Cut Backup &amp; Solar</h2>
-        <p>Estimate battery Wh for outages, check tenure constraints, and flag plug-in solar caveats.</p>
+        <p>Size battery capacity for outages, check rental constraints and flag plug-in solar rules.</p>
         <a class="btn" href="backup.html">Run backup check</a>
       </article>
 
       <article class="card">
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="12" width="28" height="24" rx="3"/><path d="M16 20h16M16 26h10"/><path d="M34 32l6 6"/></svg>
+        </div>
         <h2>Dehumidifiers &amp; Portable AC</h2>
-        <p>Match compressor vs. desiccant units to UK temperatures and check exhaust/venting realities.</p>
+        <p>Match compressor or desiccant units to cold UK spaces and confirm venting.</p>
         <a class="btn" href="climate.html">Run climate check</a>
       </article>
 
       <article class="card">
-        <h2>Privacy-First Design</h2>
-        <p>Calculations run locally in your browser. Read how we handle analytics and future guides.</p>
-        <a class="btn btn-secondary" href="privacy.html">Read privacy note</a>
+        <div class="card-icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 36V16a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v20"/><path d="M8 36h32"/><path d="M20 20h8"/></svg>
+        </div>
+        <h2>Practical Guides</h2>
+        <p>Short, scannable notes on earthing, DNO rules, tenure and running costs.</p>
+        <a class="btn btn-secondary" href="guides.html">Read the guides</a>
       </article>
+    </section>
+
+    <section class="card">
+      <h2>Trusted UK energy guidance</h2>
+      <ul class="checklist">
+        <li>BS 7671 awareness: earthing (PME / TN-C-S vs TT), temporary supplies and changeover switches.</li>
+        <li>DNO / G98 / G99 considerations for generation and plug-in kits.</li>
+        <li>Tenure caveats for renters and leaseholders — portable options preferred.</li>
+        <li>Zero cookies. All calculations stay in your browser. Informational only.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:1.25rem; border-left:4px solid var(--accent);">
+      <span class="eyebrow">Coming soon — Phase 2</span>
+      <h2>UK Home Power &amp; Damp Pack — £4.99</h2>
+      <p>Concise PDF + checklists covering BS 7671 notes, DNO steps, landlord letter templates and dehumidifier sizing. Clear disclosure: not available yet. No checkout, payment processing or tracking on this site.</p>
     </section>
   </main>
 
