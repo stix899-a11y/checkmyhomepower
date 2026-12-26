@@ -35,11 +35,14 @@
   </header>
 
   <main class="container">
-    <section class="hero">
-      <span class="eyebrow">Climate Kit</span>
+    <section class="g-hero">
+      <span class="pill">Climate kit · Zero tracking</span>
       <h1>Dehumidifier &amp; portable AC check</h1>
-      <p class="lead">Avoid wasted spend on units that struggle in cold UK garages or unsealed summer rooms.</p>
-      <img src="assets/candid-documentary-style-photo-2.jpg" alt="Homeowner with a compact dehumidifier in a typical UK unheated room" style="width:100%; max-width:640px; border-radius:12px; margin-top:1rem; aspect-ratio:16/9; object-fit:cover;">
+      <p>Avoid wasted spend on units that struggle in cold UK garages or unsealed summer rooms.</p>
+    </section>
+
+    <section class="card">
+      <img src="assets/candid-documentary-style-photo-2.jpg" alt="Homeowner with a compact dehumidifier in a typical UK unheated room" style="width:100%; max-width:640px; border-radius:12px; margin:0 0 1rem; aspect-ratio:16/9; object-fit:cover;">
 
       <form id="climate-form">
         <div class="form-grid">
@@ -75,19 +78,15 @@
         Buying for a cold garage, unheated spare room, or rented flat? The £4.99 pack includes the full selection &amp; running-cost guide → <a href="#pack-promo">Preview the pack</a>
       </p>
 
-      <!-- Clean comparison + venting illustration -->
-      <div style="margin:1.5rem 0;">
+      <div style="margin:1.5rem 0 0;">
         <h2 style="font-size:1.25rem; margin-bottom:1rem;">Which Dehumidifier?</h2>
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:1rem;">
-          <!-- Compressor card -->
-          <div style="background:#fff; border:1px solid #d4ded9; border-radius:12px; padding:1.2rem; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+          <div style="background:#fff; border:1px solid #d4ded9; border-left:5px solid #0f766e; border-radius:12px; padding:1.2rem;">
             <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.8rem;">
               <div style="width:48px; height:48px; background:#e6f4f1; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/>
                   <path d="M12 2v2"/>
-                  <circle cx="18" cy="8" r="2" fill="#0f766e" stroke="none"/>
-                  <path d="M16 10c.5.5 1 1.5 1 2.5"/>
                 </svg>
               </div>
               <div>
@@ -101,17 +100,12 @@
               <li>Quiet &amp; efficient in everyday UK living spaces</li>
             </ul>
           </div>
-
-          <!-- Desiccant card -->
-          <div style="background:#fff; border:1px solid #d4ded9; border-radius:12px; padding:1.2rem; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+          <div style="background:#fff; border:1px solid #d4ded9; border-left:5px solid #b45309; border-radius:12px; padding:1.2rem;">
             <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.8rem;">
-              <div style="width:48px; height:48px; background:#e6f4f1; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <div style="width:48px; height:48px; background:#fff7ed; border-radius:10px; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/>
                   <path d="M12 2v2"/>
-                  <path d="M16 6c1 1 1.5 2.5 1.5 4"/>
-                  <path d="M17.5 10c.5.5 1 1.5 1 2.5"/>
-                  <path d="M19 13h2"/>
                 </svg>
               </div>
               <div>
@@ -127,31 +121,23 @@
           </div>
         </div>
 
-        <!-- Portable AC venting section -->
         <h2 style="font-size:1.25rem; margin:1.8rem 0 1rem;">Portable AC Venting Requirement</h2>
-        <div style="background:#fff; border:1px solid #d4ded9; border-radius:12px; padding:1.2rem; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <div style="background:#fff; border:1px solid #d4ded9; border-radius:12px; padding:1.2rem;">
           <div style="display:flex; flex-wrap:wrap; gap:1.2rem; align-items:center;">
-            <!-- Simple clean SVG diagram -->
             <div style="flex:1 1 280px; min-width:260px;">
               <svg viewBox="0 0 360 180" width="100%" height="auto" style="max-width:420px; display:block; margin:0 auto;" aria-label="Portable AC unit inside a room with exhaust hose sealed to a window">
-                <!-- Room interior background -->
                 <rect x="10" y="20" width="240" height="140" rx="6" fill="#f0faf8" stroke="#d4ded9" stroke-width="1.5"/>
-                <!-- Outside / wall -->
                 <rect x="250" y="20" width="100" height="140" fill="#e2e8e6" stroke="#d4ded9" stroke-width="1.5"/>
                 <text x="300" y="95" font-size="11" fill="#4b5d56" text-anchor="middle" font-family="system-ui,sans-serif">Outside</text>
-                <!-- Window -->
                 <rect x="230" y="50" width="30" height="60" fill="#b8d4d0" stroke="#0f766e" stroke-width="1.5"/>
                 <line x1="245" y1="50" x2="245" y2="110" stroke="#0f766e" stroke-width="1"/>
-                <!-- AC unit -->
                 <rect x="40" y="80" width="70" height="50" rx="4" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
                 <circle cx="75" cy="105" r="6" fill="none" stroke="#0f766e" stroke-width="1.5"/>
                 <text x="75" y="70" font-size="10" fill="#0f766e" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600">Portable AC</text>
                 <text x="75" y="145" font-size="9" fill="#4b5d56" text-anchor="middle" font-family="system-ui,sans-serif">Cool indoor air</text>
-                <!-- Flexible hose -->
                 <path d="M110 105 Q160 105 200 80" fill="none" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
                 <path d="M110 105 Q160 105 200 80" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
                 <text x="155" y="70" font-size="9" fill="#0f766e" text-anchor="middle" font-family="system-ui,sans-serif">Warm exhaust expelled</text>
-                <!-- Castors hint -->
                 <circle cx="55" cy="132" r="3" fill="#4b5d56"/>
                 <circle cx="95" cy="132" r="3" fill="#4b5d56"/>
               </svg>
@@ -165,33 +151,34 @@
               </ul>
             </div>
           </div>
-          <!-- Alert banner -->
-          <div style="margin-top:1rem; padding:0.75rem 1rem; background:#fef3c7; border-left:4px solid #f59e0b; border-radius:6px; font-size:0.9rem; color:#78350f;">
-            <strong>Important:</strong> Without a sealed exhaust path, portable AC efficiency drops sharply. Confirm you can vent before buying.
+          <div class="g-warn" style="margin-top:1rem;">
+            <strong>Important</strong>
+            <p style="margin:0.3rem 0 0;">Without a sealed exhaust path, portable AC efficiency drops sharply. Confirm you can vent before buying.</p>
           </div>
         </div>
       </div>
 
       <!-- AFFILIATE_PLACEHOLDER: REPLACE_WITH_AFFILIATE_URL_DEHUMIDIFIER -->
-      <p style="margin:1rem 0; font-size:0.9rem; color:#64748B;">Typical dehumidifier range: £120–£250. <a href="guides.html#specs-climate">View compliance &amp; specs</a> · Specs &amp; register checked: Dec 2026.</p>
+      <p style="margin:1rem 0 0; font-size:0.9rem; color:#64748B;">Typical dehumidifier range: £120–£250. <a href="guides.html#specs-climate">View compliance &amp; specs</a> · Specs &amp; register checked: Dec 2026.</p>
     </section>
 
     <section class="card">
       <h2>Why the right unit matters</h2>
-      <ul class="checklist">
-        <li>Compressor dehumidifiers struggle below ~12–15°C — common in UK garages and unheated rooms.</li>
-        <li>Desiccant units cost more to run but work in cold spaces where moisture is a real problem.</li>
-        <li>Portable AC only cools effectively with a sealed exhaust; single-hose designs often pull warm air back in.</li>
-      </ul>
+      <div class="g-tiles">
+        <div class="g-tile"><strong>Cold-room limit</strong><span>Compressor dehumidifiers struggle below ~12–15°C — common in UK garages and unheated rooms.</span></div>
+        <div class="g-tile"><strong>Desiccant trade-off</strong><span>Higher running cost, but they keep working in cold spaces where moisture is a real problem.</span></div>
+        <div class="g-tile"><strong>Sealed exhaust</strong><span>Portable AC only cools effectively with a sealed hose; single-hose designs often pull warm air back in.</span></div>
+        <div class="g-tile"><strong>Check first</strong><span>Confirm venting or drain options before buying, especially in rented flats.</span></div>
+      </div>
     </section>
 
-    <section id="pack-promo" style="background:#F8FAFC; border:1px solid #E2E8F0; border-left:4px solid #0F766E; border-radius:12px; padding:1.2rem 1.4rem; margin:1.5rem 0;">
+    <section id="pack-promo" class="g-pack">
       <span class="eyebrow">Coming soon — Phase 2</span>
-      <h2>Pick the right damp or cooling kit for cold rooms — £4.99</h2>
-      <img src="assets/candid-documentary-style-photo-2.jpg" alt="Homeowner with a compact dehumidifier in a typical UK unheated room" style="width:100%; max-width:480px; border-radius:8px; margin:0.8rem 0; aspect-ratio:16/9; object-fit:cover;">
-      <p>Compare compressor vs. desiccant running costs, verify air venting rules, and get ready-to-send templates explaining why portable units aren't permanent alterations.</p>
+      <h3 style="margin:0.4rem 0 0.4rem;">Pick the right damp or cooling kit for cold rooms — £4.99</h3>
+      <img src="assets/candid-documentary-style-photo-2.jpg" alt="Homeowner with a compact dehumidifier in a typical UK unheated room" style="width:100%; max-width:480px; border-radius:8px; margin:0.6rem 0; aspect-ratio:16/9; object-fit:cover;">
+      <p style="margin:0;">Compare compressor vs. desiccant running costs, verify air venting rules, and get ready-to-send templates explaining why portable units aren't permanent alterations.</p>
       <!-- STRIPE_PLACEHOLDER: REPLACE_WITH_STRIPE_PAYMENT_LINK -->
-      <p style="margin-top:0.8rem;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when Phase 2 launches (one-off £4.99 · no tracking)</a></p>
+      <p style="margin:0.7rem 0 0;"><a href="mailto:?subject=Notify%20me%3A%20Home%20Power%20%26%20Damp%20Pack">Get notified when Phase 2 launches (one-off £4.99 · no tracking)</a></p>
     </section>
   </main>
 
