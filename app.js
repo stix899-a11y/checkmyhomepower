@@ -17,7 +17,6 @@
       '</div>';
   }
 
-  // Wattage presets for backup form
   const loadInput = el("load-watts");
   if (loadInput) {
     document.querySelectorAll(".preset").forEach(function (btn) {
@@ -29,7 +28,6 @@
     });
   }
 
-  // Backup / power-cut checker — deterministic, offline
   const backupForm = el("backup-form");
   if (backupForm) {
     backupForm.addEventListener("submit", function (e) {
@@ -38,12 +36,18 @@
       const load = Math.max(50, Number(el("load-watts").value || 400));
       const hours = Math.max(1, Number(el("outage-hours").value || 4));
       const solar = el("solar-type").value;
-      const neededWh = Math.round(load * hours * 1.15);
+      const baseWh = Math.round(load * hours);
+      const reserveWh = Math.round(baseWh * 1.25);
+      const runtimeNote = load >= 1500
+        ? "Loads of 1,500 W and above (kettles, fan heaters, microwaves) drain a portable battery in minutes. Size for fridge, lights, router and chargers instead."
+        : "Realistic runtime is for continuous watts. A fridge cycles; a router and lamps run steadily. Check surge rating before relying on a pump or boiler.";
 
       const points = [
-        "Standalone battery storage (portable power station): usable target with ~15% inverter overhead is ~" + neededWh + " Wh. This is off-grid/outage backup, not grid-feeding microgeneration.",
-        "Battery storage that imports power for later supply sits outside SI 2026/848. Do not treat a power station as plug-in solar.",
-        "Check continuous and surge AC watts against fridge, boiler and pump start-up loads."
+        "Estimated energy: " + load + " W × " + hours + " h = " + baseWh + " Wh.",
+        "Reserve (Wh × 1.25) for inverter efficiency and headroom: ~" + reserveWh + " Wh usable.",
+        runtimeNote,
+        "Standalone battery storage (portable power station) is off-grid/outage backup. It is not SI 2026/848 plug-in solar.",
+        "Battery storage that imports power for later supply sits outside the plug-in solar route."
       ];
 
       if (tenure === "rented") {
@@ -55,9 +59,8 @@
       }
 
       if (solar === "plugin") {
-        points.push("SI 2026/848 plug-in solar (separate from battery backup): GB only (England, Scotland, Wales; NI separate), in force 27 Aug 2026, max 800W AC, Interim Product Specification v2.");
-        points.push("Verify the exact model code and Compliant status on the ENA Connect Direct Live Device Register before buying.");
-        points.push("Direct BS 1363 socket only — no extension leads, travel adaptors or daisy-chaining. 28-day G98 DNO notification. Not for timber balconies, combustible cladding or fire-remediation buildings.");
+        points.push("SI 2026/848 plug-in solar (separate from battery backup): GB only (England, Scotland, Wales; Northern Ireland separate), in force 27 Aug 2026, max 800W/800VA AC.");
+        points.push("5A-fused BS 1363 direct socket only — no extension leads or adaptors. Check exact model and Compliant status on ENA Connect Direct. 28-day G98 DNO notification. Not for timber balconies, combustible cladding or fire-remediation buildings.");
       } else if (solar === "fixed") {
         points.push("Fixed roof PV is not the SI 2026/848 plug-in route. Expect G98 or G99 notification and a competent-person design under BS 7671.");
       } else {
@@ -68,14 +71,13 @@
       renderResult(
         el("backup-result"),
         ok ? "ok" : "warn",
-        "Target battery capacity: ~" + neededWh + " Wh",
-        "Offline estimate for essential UK loads. Battery backup is separate from SI 2026/848 plug-in solar.",
+        "Target battery capacity: ~" + reserveWh + " Wh",
+        "Offline estimate. Battery backup is separate from SI 2026/848 plug-in solar.",
         points
       );
     });
   }
 
-  // Climate checker — deterministic, offline
   const climateForm = el("climate-form");
   if (climateForm) {
     climateForm.addEventListener("submit", function (e) {
@@ -83,28 +85,27 @@
       const issue = el("climate-issue").value;
       const room = el("room-size").value;
       const vent = el("window-vent").value;
-
       const points = [];
       let ok = true;
 
       if (room === "large") {
-        points.push("Large or open-plan spaces often need zonal sizing or continuous drainage rather than one undersized unit.");
+        points.push("Open-plan / large area: treat as roughly 40–60 m³ or more. One undersized unit will struggle; zone the space or choose a higher-capacity model.");
       } else if (room === "medium") {
-        points.push("A lounge or home office is usually within a single mid-size unit if doors stay closed.");
+        points.push("Lounge / home office: typically about 25–40 m³. A mid-size unit is usually enough if doors stay closed.");
       } else {
-        points.push("A single bedroom or box room is usually within a compact unit if the door stays closed.");
+        points.push("Single bedroom / box room: typically about 12–25 m³. A compact unit is usually enough if the door stays closed.");
       }
 
+      points.push("Compressor dehumidifier: best above roughly 15°C in heated rooms. Lower running cost, but coils can frost in cold UK garages, lofts and unheated spare rooms.");
+      points.push("Desiccant dehumidifier: keeps extracting moisture below 15°C and near freezing. Higher running cost, and it adds a little warmth while running.");
+
       if (issue === "damp") {
-        points.push("Compressor dehumidifier: best in heated rooms above roughly 15°C. Lower running cost, but coils can frost in cold UK garages, lofts and unheated spare rooms.");
-        points.push("Desiccant dehumidifier: keeps extracting moisture near freezing and in cold spaces. Higher running cost, and it adds a little warmth while running.");
         points.push("Confirm tank emptying or a continuous drain route before buying, especially in a rented flat.");
       } else {
         points.push("Portable AC only cools effectively when the flexible exhaust hose is sealed to a window so warm air leaves the building.");
-        points.push("Single-hose designs pull outdoor air back in if the seal is poor. Use a proper window seal kit for sliding or casement windows.");
         if (vent === "none") {
           ok = false;
-          points.push("No venting option selected. Without a sealed exhaust path the unit will struggle to cool the room — reconsider before buying.");
+          points.push("No venting option selected. Without a sealed exhaust path the unit will struggle to cool the room — do not buy until you can vent.");
         } else if (vent === "seal") {
           points.push("A sliding or casement seal kit is a suitable exhaust path if fitted correctly.");
         } else {
@@ -122,7 +123,6 @@
     });
   }
 
-  // Permission letter copy and plain-text download (no backend)
   function templateText(id) {
     const node = el(id);
     return node ? (node.value || node.textContent || "") : "";
