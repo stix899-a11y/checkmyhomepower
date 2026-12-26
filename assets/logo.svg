@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Check My Home Power logo">
+  <rect width="48" height="48" rx="10" fill="#0f766e"/>
+  <path d="M12 30V20l12-8 12 8v10" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="20" y="26" width="8" height="8" rx="1" fill="#e6f4f1"/>
+  <path d="M22 28h4M22 30h4" stroke="#0f766e" stroke-width="1.2"/>
+</svg>
