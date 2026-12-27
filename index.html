@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://checkmyhomepower.co.uk/">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home-page">
   <header class="site-header">
     <div class="nav-wrap">
       <div class="header-top">
@@ -36,51 +36,76 @@
   </header>
 
   <main class="container">
-    <section class="hero hero-with-visual">
-      <div>
+    <section class="home-hero">
+      <div class="home-hero-copy">
         <span class="eyebrow">Independent UK Energy Checker</span>
         <h1>Does the kit fit your home?</h1>
+        <p class="lead">Plain-English compatibility checks for power-cut backup, plug-in solar, dehumidifiers and portable AC — built around real tenure, earthing and climate constraints.</p>
+        <div class="home-cta">
+          <a class="btn" href="backup.html">Start Compatibility Check</a>
+          <a class="btn btn-ghost" href="readiness.html">72-Hour Be Ready Checklist</a>
+        </div>
         <div class="pill-row">
           <span class="pill">GB SI 2026/848</span>
           <span class="pill pill-amber">Renters check</span>
           <span class="pill">Battery backup</span>
         </div>
-        <p class="lead">Avoid costly mismatches. Get plain-English compatibility checks for power-cut backup, plug-in solar, dehumidifiers and portable AC — built around real tenure, earthing and climate constraints.</p>
       </div>
-      <div class="hero-visual">
-        <img src="assets/workspaceartifactssmaller-homessmall-uk-house.jpg" alt="Typical smaller UK terraced home" width="480" height="270" style="border-radius:12px; max-width:100%; height:auto;">
-      </div>
+      <figure class="home-hero-frame">
+        <img src="assets/be-ready-uk-home-exterior.jpg" alt="Typical smaller UK terraced home on a cloudy day" width="720" height="900">
+        <figcaption>Typical UK terrace · cloudy daylight</figcaption>
+      </figure>
     </section>
 
-    <section class="grid-3">
-      <article class="card">
-        <img src="assets/candid-natural-documentary-photo-1.jpg" alt="Family using a portable power station during a power cut in a terraced home" width="180" height="100" style="border-radius:8px; margin-bottom:0.8rem; object-fit:cover;">
+    <nav class="home-utility" aria-label="Quick links">
+      <a href="privacy.html">Zero tracking · static UK checks</a>
+      <a href="https://www.powercut105.com/en/" rel="noopener">105 power cut line</a>
+      <a href="readiness.html">Be Ready 72-hour guide</a>
+      <a href="downloads/be-ready-72-hour-checklist.html">Free A4 downloads</a>
+    </nav>
+
+    <section class="home-features">
+      <article class="card feature-tall">
+        <div class="feature-media">
+          <span class="feature-badge">GB SI 2026/848</span>
+          <img src="assets/candid-natural-documentary-photo-1.jpg" alt="Family using a portable power station during a power cut in a terraced home">
+        </div>
         <h2>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px; margin-right:0.3rem;"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/></svg>
-          Power-Cut Backup &amp; Solar
+          Power-Cut Backup & Solar
         </h2>
         <p>Size battery capacity correctly and check whether rental rules or DNO steps apply before you buy.</p>
         <a class="btn" href="backup.html">Run backup check</a>
       </article>
 
-      <article class="card">
-        <img src="assets/candid-documentary-style-photo-2.jpg" alt="Homeowner with a dehumidifier in a typical UK unheated room" width="180" height="100" style="border-radius:8px; margin-bottom:0.8rem; object-fit:cover;">
+      <article class="card feature-climate">
+        <div class="feature-media climate">
+          <span class="feature-badge amber">Climate · cold rooms</span>
+          <img src="assets/candid-documentary-style-photo-2.jpg" alt="Homeowner with a dehumidifier in a typical UK unheated room">
+        </div>
         <h2>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px; margin-right:0.3rem;"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg>
-          Dehumidifiers &amp; Portable AC
+          Dehumidifiers & Portable AC
         </h2>
         <p>Match the right technology to cold spaces and confirm you can vent or drain properly.</p>
         <a class="btn" href="climate.html">Run climate check</a>
       </article>
 
-      <article class="card">
-        <img src="assets/natural-candid-photo-3.jpg" alt="Landlord and tenant reviewing permission paperwork together" width="180" height="100" style="border-radius:8px; margin-bottom:0.8rem; object-fit:cover;">
-        <h2>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px; margin-right:0.3rem;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          Guides &amp; Resources
-        </h2>
-        <p>Practical notes on earthing, DNO rules, tenure, running costs and what to do in a power cut.</p>
-        <a class="btn" href="guides.html">Read the guides</a>
+      <article class="card feature-library">
+        <div class="feature-media wide">
+          <img src="assets/natural-candid-photo-3.jpg" alt="Landlord and tenant reviewing permission paperwork together">
+        </div>
+        <div class="feature-library-copy">
+          <h2>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px; margin-right:0.3rem;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Editorial & Printable Library
+          </h2>
+          <p>Practical notes on earthing, DNO rules, tenure and running costs, plus free A4 sheets you can print and stick up.</p>
+          <div class="home-cta">
+            <a class="btn" href="guides.html">Read the guides</a>
+            <a class="btn btn-secondary" href="downloads/be-ready-72-hour-checklist.html">Open A4 downloads</a>
+          </div>
+        </div>
       </article>
     </section>
 
