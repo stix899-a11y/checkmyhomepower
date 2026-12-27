@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Home Resilience & Comms Pack — printable sheets</title>
+  <style>
+    :root { --ink:#0f172a; --teal:#0f5c52; --line:#94a3b8; --gov:#1d70b8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #e8eeec; }
+    .no-print { background: #0f5c52; color: #fff; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .no-print button { background: #fff; color: #0f5c52; border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 700; cursor: pointer; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 12px auto; background: #fff; padding: 12mm; box-shadow: 0 8px 24px rgba(15,23,42,0.12); }
+    h1 { font-size: 1.25rem; margin: 0 0 4px; }
+    h2 { font-size: 1rem; margin: 10px 0 6px; color: var(--teal); }
+    p, li { font-size: 0.82rem; line-height: 1.35; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .box { border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-height: 34px; }
+    .box span { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: #475569; }
+    .line { border-bottom: 1px solid #cbd5e1; height: 18px; margin-top: 4px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+    th, td { border: 1px solid var(--line); padding: 5px 6px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; }
+    .warn { border: 1px solid #fdba74; border-left: 5px solid #b45309; background: #fff7ed; padding: 6px 8px; font-size: 0.8rem; margin: 8px 0; }
+    .tick { width: 14px; height: 14px; border: 1.5px solid var(--ink); display: inline-block; margin-right: 6px; vertical-align: -2px; }
+    footer { margin-top: 10px; font-size: 0.68rem; color: #475569; border-top: 1px solid #cbd5e1; padding-top: 4px; }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+      .sheet { width: auto; min-height: auto; margin: 0; box-shadow: none; padding: 0; page-break-after: always; }
+      .sheet:last-of-type { page-break-after: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print">
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    <span>Three A4 sheets. Print, then laminate the first for the fridge. Sample of the £4.99 pack — checkout is not live.</span>
+  </div>
+
+  <main class="sheet">
+    <h1>Family Comms & Check-In Card</h1>
+    <p>Fridge copy. Fill in, laminate, and keep next to the radios.</p>
+    <div class="row">
+      <div class="box"><span>Household names</span><div class="line"></div><div class="line"></div></div>
+      <div class="box"><span>Rally point</span><div class="line"></div><div class="line"></div></div>
+      <div class="box"><span>Out-of-area contact</span><div class="line"></div></div>
+      <div class="box"><span>Their number</span><div class="line"></div></div>
+    </div>
+    <h2>Radios</h2>
+    <div class="row">
+      <div class="box"><span>PMR446 channel</span><div class="line"></div></div>
+      <div class="box"><span>CTCSS / DCS code</span><div class="line"></div></div>
+    </div>
+    <p class="warn">Sub-tones reduce noise from other users. They do not stop anyone on the same channel hearing you.</p>
+    <h2>Hourly 5-minute windows</h2>
+    <table>
+      <tr><th>Window</th><th>Who calls</th><th>Heard? Y/N</th></tr>
+      <tr><td>Top of the hour, 5 minutes</td><td></td><td></td></tr>
+      <tr><td>Next hour</td><td></td><td></td></tr>
+      <tr><td>Next hour</td><td></td><td></td></tr>
+    </table>
+    <p>Switch the radios off between windows. Write the mesh channel key on paper as well as in the app.</p>
+    <footer>checkmyhomepower.co.uk · Independent · Zero tracking · Sample sheet from the £4.99 pack</footer>
+  </main>
+
+  <main class="sheet">
+    <h1>UK Legal Radio & Node Quick-Sheet</h1>
+    <table>
+      <tr><th>Option</th><th>Rule</th><th>Do not</th></tr>
+      <tr>
+        <td>PMR446</td>
+        <td>Licence-free. 446.0–446.2 MHz. Max 0.5 W (500 mW) ERP. Fixed integral antenna.</td>
+        <td>Fit an external antenna.</td>
+      </tr>
+      <tr>
+        <td>Meshtastic / LoRa</td>
+        <td>Ofcom IR2030. EU_868: 869.40–869.65 MHz, up to 500 mW ERP, 10% duty cycle.</td>
+        <td>Use US_915. Override the duty cycle.</td>
+      </tr>
+    </table>
+    <p class="warn"><strong>NEVER US_915.</strong> It interferes with licensed UK mobile networks. Set EU_868 before you switch the node on.</p>
+    <h2>Before you buy or switch on</h2>
+    <p><span class="tick"></span>UKCA or CE mark on the unit.</p>
+    <p><span class="tick"></span>Change any default Bluetooth PIN.</p>
+    <p><span class="tick"></span>Antenna gain counts toward the ERP limit.</p>
+    <h2>Placement</h2>
+    <p>Height beats wattage. A windowsill or loft with a view of the street outperforms a more powerful node in a bag. Line of sight is what a hop needs. Terraces and concrete flats shorten range; a hill or open coast can stretch it.</p>
+    <footer>checkmyhomepower.co.uk · Informational only · Confirm the exact model before use</footer>
+  </main>
+
+  <main class="sheet">
+    <h1>Blackout Action & Recovery Log</h1>
+    <h2>Before</h2>
+    <p><span class="tick"></span>Radios and banks charged. Channel and BBC frequency written down.</p>
+    <p><span class="tick"></span>Fridge and freezer closed. A coin or cup on a frozen item as a thaw check.</p>
+    <p><span class="tick"></span>Router and phones on a ration plan.</p>
+    <h2>During</h2>
+    <table>
+      <tr><th>Time</th><th>What you did</th><th>Notes</th></tr>
+      <tr><td></td><td>AM/FM or wind-up radio checked</td><td></td></tr>
+      <tr><td></td><td>Hourly radio window</td><td></td></tr>
+      <tr><td></td><td>Devices rationed</td><td></td></tr>
+    </table>
+    <h2>After — claim timestamps</h2>
+    <div class="row">
+      <div class="box"><span>Power cut started</span><div class="line"></div></div>
+      <div class="box"><span>Power restored</span><div class="line"></div></div>
+      <div class="box"><span>DNO / 105 reference</span><div class="line"></div></div>
+      <div class="box"><span>Ofgem / insurer note</span><div class="line"></div></div>
+    </div>
+    <p>Write the time you first noticed the cut, and the time it came back. Keep this sheet with any photos of spoiled food.</p>
+    <footer>checkmyhomepower.co.uk · Sample of the £4.99 pack · Checkout not live</footer>
+  </main>
+</body>
+</html>
