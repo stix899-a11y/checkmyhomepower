@@ -1101,6 +1101,21 @@ details > div { padding: 0.8rem 1rem; }
 .triage-grid .revenue-card .btn { margin-top: auto; align-self: flex-start; }
 @media (min-width: 760px) { .triage-grid { grid-template-columns: repeat(3, 1fr); } }
 
+/* Scoped mobile stack — does not alter the matrix block below */
+main.container { min-width: 0; overflow-x: clip; }
+.g-hero p, .g-hero h1, .home-page .home-hero h1, .home-page .home-hero .lead, .cta-banner p, .cta-banner h2 {
+  margin-left: 0;
+  text-indent: 0;
+  padding-left: 0;
+}
+@media (max-width: 900px) {
+  .g-stats, .g-tiles, .g-split, .g-steps, .kit-grid, .triage-grid, .notes-grid {
+    grid-template-columns: 1fr;
+    min-width: 0;
+  }
+  .g-stat, .g-tile, .card { min-width: 0; }
+}
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }
