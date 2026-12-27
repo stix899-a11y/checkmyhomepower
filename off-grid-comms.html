@@ -128,111 +128,87 @@
       </ul>
     </section>
 
+    <aside class="disclose" aria-label="Commercial disclosure">
+      <strong>Ad / Affiliate links — TODO.</strong> Sponsored partner slots — TODO.
+      When a link is marked as a partner, it may earn this independent site a commission at no extra cost to you. No cookies and no tracking scripts run on this site. Editorial advice does not depend on these slots.
+    </aside>
+
     <section class="card" id="kit">
       <img src="assets/comms-full-kit.jpg" alt="Household communications kit: walkie-talkies, a mesh node, batteries, a power bank and a wind-up radio" style="width:100%; max-width:640px; border-radius:10px; margin:0 0 0.8rem; aspect-ratio:16/9; object-fit:cover;">
       <h2>Hardware shortlist</h2>
-      <p>Four roles, not a shopping list. Examples only. Confirm the exact model is UK-legal and on the correct band. No live retailer links yet.</p>
+      <p>Four roles. Examples only. Confirm the exact model is UK-legal and on the correct band. No live retailer links yet.</p>
       <div class="kit-grid">
         <article class="revenue-card">
           <img src="assets/comms-street-checkin.jpg" alt="Two neighbours checking in with walkie-talkies outside a UK terrace" style="width:100%; border-radius:8px; margin:0 0 0.5rem; aspect-ratio:3/2; object-fit:cover;">
-          <h3>1. PMR446 voice packs</h3>
-          <p>Twin or quad family sets with a fixed antenna. Agree a channel and a CTCSS or DCS code in advance. The code filters noise; it does not stop anyone else on that channel hearing you.</p>
-          <!-- TODO: Awin/Currys/AO/Amazon UK PMR446 link -->
+          <span class="pill">PMR446 fixed-antenna</span>
+          <h3>PMR446 family voice packs</h3>
+          <p>Twin or quad sets with a fixed antenna. A CTCSS or DCS code filters noise; it does not stop anyone else on that channel hearing you.</p>
+          <!-- TODO: AWIN_PMR446_URL -->
+          <!-- TODO: Awin / Impact / Direct / Amazon UK fallback -->
           <span class="soon">Pending approval</span>
         </article>
         <article class="revenue-card">
           <img src="assets/comms-node-phone.jpg" alt="Small mesh radio node beside a phone on a kitchen table" style="width:100%; border-radius:8px; margin:0 0 0.5rem; aspect-ratio:4/3; object-fit:cover;">
-          <h3>2. Pocket and desk EU_868 nodes</h3>
-          <p>A pocket node such as a SenseCAP T1000-E, or a starter board you can leave on a desk. Pair by Bluetooth, or use a unit with its own screen. Set to EU_868 before first power-on.</p>
-          <!-- TODO: UK EU_868 specialist retailer affiliate link -->
+          <span class="pill">Ofcom IR2030 EU_868 only — never US_915</span>
+          <h3>UK EU_868 pocket and desk nodes</h3>
+          <p>A pocket node or a desk board for off-grid text and GPS hops. Set the region to EU_868 before first power-on.</p>
+          <!-- TODO: MESH_EU868_URL -->
+          <!-- TODO: Awin / Impact / Direct / Amazon UK fallback -->
           <span class="soon">Pending approval</span>
         </article>
         <article class="revenue-card">
-          <h3>3. Home, relay and solar nodes</h3>
-          <p>A node in a window or loft beats a more powerful one in a pocket. Elevation matters more than wattage. A small solar trickle can keep a relay alive if the mains fail.</p>
-          <!-- TODO: UK relay/enclosure/solar kit affiliate link -->
+          <span class="pill">UKCA/CE verify</span>
+          <h3>Solar, rooftop relay and enclosure kits</h3>
+          <p>A node in a window or loft beats a more powerful one in a pocket. Elevation matters more than wattage.</p>
+          <!-- TODO: RELAY_KIT_URL -->
+          <!-- TODO: Awin / Impact / Direct / Amazon UK fallback -->
           <span class="soon">Pending approval</span>
         </article>
         <article class="revenue-card">
-          <h3>4. Comms power and broadcast backup</h3>
-          <p>Rechargeable AA/AAA cells, a USB-C power bank, and an AM/FM or wind-up set for BBC local updates. Radios are useless if the batteries are flat.</p>
-          <!-- TODO: EcoFlow/Anker/Awin link -->
+          <span class="pill">UKCA/CE verify</span>
+          <h3>Comms power and AM/FM/wind-up backup</h3>
+          <p>Rechargeable cells, a USB-C bank, and a wind-up or battery radio for BBC local updates.</p>
+          <!-- TODO: POWER_COMMS_URL -->
+          <!-- TODO: Awin / Impact / Direct / Amazon UK fallback -->
           <span class="soon">Pending approval</span>
         </article>
       </div>
-      <p style="margin:0.7rem 0 0; font-size:0.88rem; color:#334155;">Links marked with partner tags may earn this independent site a commission at no extra cost to you. No cookies or tracking scripts run on this site. No live links yet.</p>
+      <p style="margin:0.7rem 0 0; font-size:0.88rem; color:#334155;">Partner links may earn a commission at no extra cost to you. No cookies or tracking scripts run on this site.</p>
     </section>
 
-    <section class="card" id="playbooks">
-      <h2>Practical playbooks</h2>
-      <h3>Range and terrain</h3>
-      <p>In Plymouth and the rest of the South West, a terrace or a flat is a different problem from a hill or the coast. Built-up streets eat range. Line of sight is what a hop actually needs. A node on a windowsill or in a loft will outperform a higher-power set left in a bag. Hills and open coast can stretch a hop; a valley or a concrete block will not.</p>
-      <img src="assets/comms-writing-plan.jpg" alt="Writing a family check-in plan beside a walkie-talkie in a UK kitchen" style="width:100%; max-width:420px; border-radius:10px; margin:0.4rem 0 0.8rem; aspect-ratio:3/2; object-fit:cover;">
-      <h3>Family check-in protocol</h3>
-      <ul class="checklist">
-        <li>Pre-agree a PMR446 channel and a CTCSS or DCS code. Write it on paper.</li>
-        <li>Remember the code filters other users' noise. It does not encrypt the call.</li>
-        <li>Check in for 5 minutes at the top of each hour, then switch off to save the battery.</li>
-        <li>On a mesh, use a private channel with 256-bit AES. Share the key on paper, not only in an app.</li>
-      </ul>
-      <h3>Before, during and after</h3>
+    <section class="upgrade-pack" id="pack-funnel">
+      <span class="eyebrow">Free overview now · full pack later</span>
+      <h2 style="margin:0.45rem 0 0.4rem;">£4.99 UK Home Resilience & Comms Pack</h2>
       <div class="kit-grid">
         <article class="revenue-card">
-          <h3>Before</h3>
-          <p>Charge radios and banks. Write the channel, the BBC frequency and paper numbers. Test a hop from the window.</p>
-          <a href="readiness.html#comms">Be Ready checklist</a>
+          <h3>Free on this page</h3>
+          <p>The comparison, the compliance checklist, and the hourly check-in tip. Enough to start.</p>
         </article>
         <article class="revenue-card">
-          <h3>During</h3>
-          <p>Use the hourly window. Keep transmissions short. Listen to local radio for official updates. Do not chase range.</p>
-          <a href="readiness.html">72-hour guide</a>
-        </article>
-        <article class="revenue-card">
-          <h3>After</h3>
-          <p>Recharge everything. Note what failed. Update the paper plan. The printable sheet lives in the £4.99 pack.</p>
-          <a href="resources.html#resilience-pack">Family Comms & Check-In Plan</a>
+          <h3>In the £4.99 pack</h3>
+          <ul>
+            <li>Printable Family Comms & Check-In Plan</li>
+            <li>PMR446 channel and CTCSS matrix</li>
+            <li>EU_868 node placement sheet</li>
+            <li>Ofgem and insurance claim log</li>
+          </ul>
         </article>
       </div>
-    </section>
-
-    <section class="upgrade-pack">
-      <span class="eyebrow">Free tip now · full sheet in the pack</span>
-      <h2 style="margin:0.45rem 0 0.4rem;">Family Comms & Check-In Plan</h2>
-      <p style="margin:0;"><strong>Free tip:</strong> pre-agree a PMR446 channel and CTCSS code, and check in for 5 minutes at the top of each hour.</p>
-      <p style="margin:0.55rem 0 0;">The expanded printable sheet sits inside the future £4.99 Complete UK Home Resilience & Energy Pack, with space for channels, node names and a paper map.</p>
       <!-- TODO: Replace with Gumroad / Lemon Squeezy / Stripe Payment Link -->
-      <p style="margin:0.7rem 0 0;"><a class="btn" href="resources.html#resilience-pack">See the £4.99 pack</a> <span style="margin-left:0.35rem; font-size:0.85rem; color:#64748b;">Coming soon · no tracking</span></p>
+      <p style="margin:0.8rem 0 0;"><a class="btn" href="resources.html#resilience-pack" data-slot="pack-checkout">See the £4.99 pack</a> <span style="margin-left:0.35rem; font-size:0.85rem; color:#64748b;">Coming soon · no tracking</span></p>
     </section>
 
     <section class="card" id="roadmap">
       <span class="eyebrow">Separated from the advice above</span>
-      <h2>Partner and monetisation roadmap</h2>
-      <p>Nothing in this block is live. Editorial advice above does not depend on it.</p>
-      <div class="kit-grid">
-        <article class="revenue-card">
-          <h3>Tier 1 · Affiliates</h3>
-          <p>Awin, Amazon Associates UK, and specialist EU_868 vendors. Pending approval.</p>
-          <!-- TODO: Tier 1 affiliate networks and UK retailers -->
-          <span class="soon">Pending approval</span>
-        </article>
-        <article class="revenue-card">
-          <h3>Tier 2 · Digital pack</h3>
-          <p>£4.99 Resilience Pack, including the Family Comms & Check-In Plan.</p>
-          <!-- TODO: Tier 2 Gumroad / Lemon Squeezy / Stripe Payment Link -->
-          <span class="soon">Coming soon</span>
-        </article>
-        <article class="revenue-card">
-          <h3>Tier 3 · Sponsored partner</h3>
-          <p>Fixed-fee slot for a vetted UK radio or mesh supplier. Enquire via the About page.</p>
-          <!-- TODO: Tier 3 sponsored partner enquiry for UK radio/mesh suppliers -->
-          <p style="margin:0;"><a class="btn btn-secondary" href="about.html">Enquire</a></p>
-        </article>
-        <article class="revenue-card">
-          <h3>Tier 4 · Offline attribution</h3>
-          <p><code>?src=plymouth-comms</code> and <code>PL-xx</code> batch codes appear only in static server logs. No cookies.</p>
-          <!-- TODO: Tier 4 offline src tags for Plymouth comms batches -->
-        </article>
-      </div>
+      <h2>Sponsored partner and trade directory</h2>
+      <p>Enquire / Partner slot available. Aimed at vetted UK radio and mesh shops, and energy or backup installers. No live listings.</p>
+      <!-- TODO: PARTNER_CONTACT_HREF -->
+      <p style="margin:0.6rem 0 0;"><a class="btn btn-secondary" href="about.html">Enquire</a></p>
+      <h3 style="margin-top:1rem;">Local attribution, without cookies</h3>
+      <p>Flyer codes such as <code>PLYMOUTH-COMMS</code> and <code>PL-xx</code>, and clean paths such as <code>?src=plymouth-comms</code>, can be read from static server or CDN logs. No UTM parameters, no cookies, no analytics script.</p>
+      <!-- TODO: Tier 4 offline src tags for Plymouth comms batches -->
+      <h3>Why we do not dropship unvetted imports</h3>
+      <p>UKCA and CE marking, an <code>EU_868</code> region lock, battery shipping rules, and HMRC’s £135 VAT threshold make casual imports a poor fit. We will only link kit that can be sold legally into Great Britain.</p>
     </section>
 
     <section class="g-pack">
