@@ -1051,6 +1051,12 @@ details > div { padding: 0.8rem 1rem; }
   .revenue-grid { grid-template-columns: 1fr; }
 }
 
+/* Off-grid comms table */
+.comms-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+.comms-table th, .comms-table td { border: 1px solid #d4ded9; padding: 0.5rem 0.55rem; text-align: left; vertical-align: top; }
+.comms-table thead th { background: #f1f5f9; color: #0f5c52; }
+.comms-table tbody th { background: #f8fafc; }
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }

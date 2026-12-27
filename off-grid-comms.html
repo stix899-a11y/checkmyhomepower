@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Off-Grid Family Communications (PMR446 & Meshtastic) — Check My Home Power</title>
+  <meta name="description" content="Plain-English UK guide to licence-free family communications when mobile networks fail: PMR446, Meshtastic on EU_868, and wind-up radio.">
+  <link rel="canonical" href="https://checkmyhomepower.co.uk/off-grid-comms.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <div class="header-top">
+        <div class="header-left">
+          <a class="brand" href="index.html">
+            <img src="assets/logo.svg" alt="" width="36" height="36" style="border-radius:8px;">
+            <span>Check My Home Power</span>
+          </a>
+          <span class="tagline">Plain-English checks for UK homes</span>
+        </div>
+        <span class="uk-badge">🇬🇧 Independent · Zero tracking</span>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="backup.html">Backup & Solar</a>
+        <a href="readiness.html">Be Ready</a>
+        <a href="climate.html">Damp & AC</a>
+        <a href="guides.html">Guides</a>
+        <a href="resources.html">Resources</a>
+        <a href="faq.html">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="g-hero">
+      <span class="eyebrow">UK off-grid comms · Ofcom licence-free</span>
+      <h1>Off-Grid Family Communications: When Mobile Networks Go Down</h1>
+      <p>A plain-English UK guide on keeping families and neighbours connected during severe weather, power cuts or mobile mast outages, using legal, licence-free hardware. This sits inside the same 72-hour Be Ready window as the rest of this site. It is not a forecast of an outage.</p>
+    </section>
+
+    <section class="card">
+      <h2>Three licence-free options, in plain English</h2>
+      <p>Use this table to pick the right tool. Voice for the street, text and location across a town mesh, and a one-way radio for official updates.</p>
+      <div class="guide-matrix-wrap">
+        <table class="comms-table">
+          <thead>
+            <tr>
+              <th>Option</th>
+              <th>UK legal basis</th>
+              <th>Frequency & power</th>
+              <th>Best for</th>
+              <th>Realistic range</th>
+              <th>Privacy / encryption</th>
+              <th>Battery life</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>PMR446 walkie-talkies</th>
+              <td>Licence-free in the UK</td>
+              <td>446.0–446.2 MHz, max 0.5 W (500 mW) ERP, fixed integral antenna</td>
+              <td>Instant voice check-ins across a street or neighbourhood</td>
+              <td>A few hundred metres in built-up areas; 1–2 km in the open</td>
+              <td>Shared channels, unencrypted</td>
+              <td>Hours to a day on AA or a built-in pack, if you keep transmissions short</td>
+            </tr>
+            <tr>
+              <th>Meshtastic / LoRa mesh</th>
+              <td>Licence-free under Ofcom IR2030 on EU_868</td>
+              <td>869.4–869.65 MHz, up to 500 mW ERP, 10% duty cycle</td>
+              <td>Off-grid text and GPS location hopping between nodes</td>
+              <td>About 2–5 km per hop; further across a town mesh</td>
+              <td>256-bit AES on private channels</td>
+              <td>Days on a small battery, because it is not always transmitting</td>
+            </tr>
+            <tr>
+              <th>AM/FM / wind-up radio</th>
+              <td>Receive-only broadcast reception</td>
+              <td>Local BBC Radio FM/AM</td>
+              <td>Official local updates when internet and mobile data fail</td>
+              <td>One-way, as far as the local transmitter reaches</td>
+              <td>Public broadcast</td>
+              <td>Wind-up or batteries; no network needed</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <aside class="g-warn" role="note">
+        <strong>UK safety callout.</strong> Use only <code>EU_868</code> in the UK — never <code>US_915</code>. US_915 interferes with licensed UK mobile networks. Buy or set the node for the EU band before you switch it on.
+      </aside>
+    </section>
+
+    <section class="card">
+      <h2>Hardware shortlist</h2>
+      <p>Examples only. Prices and stock change; confirm the exact model is UK-legal and set to the correct band. Links below are not live yet.</p>
+      <div class="revenue-grid">
+        <article class="revenue-card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4"/><path d="M8 7v10"/><path d="M12 4v16"/><path d="M16 7v10"/><path d="M20 10v4"/></svg>
+          <h3>Family voice kit (PMR446)</h3>
+          <p>Twin or quad packs, for example Motorola Talkabout T62 / T92 H2O, Kenwood or Icom. Shared channels, so agree a channel and a CTCSS code in advance.</p>
+          <!-- TODO: Insert Awin/Currys/AO/Amazon UK affiliate link for PMR446 twin/quad packs -->
+          <span class="soon">Coming soon</span>
+        </article>
+        <article class="revenue-card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49"/><path d="M7.76 16.24a6 6 0 0 1 0-8.49"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M4.93 19.07a10 10 0 0 1 0-14.14"/></svg>
+          <h3>Off-grid text & GPS mesh</h3>
+          <p>Ready-made pocket nodes such as the SenseCAP T1000-E, or a standalone unit such as the LILYGO T-Deck. Pair by Bluetooth, or use a unit with its own screen. Set to EU_868.</p>
+          <!-- TODO: Insert UK specialist retailer / affiliate link for EU_868 Meshtastic nodes -->
+          <span class="soon">Coming soon</span>
+        </article>
+        <article class="revenue-card">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/></svg>
+          <h3>Power & backup essentials</h3>
+          <p>Rechargeable AA/AAA cells (for example Eneloop), a USB-C power bank, and a wind-up emergency radio for BBC local updates.</p>
+          <!-- TODO: Insert EcoFlow / Anker / Pro Breeze / Awin affiliate links -->
+          <span class="soon">Coming soon</span>
+        </article>
+      </div>
+      <p style="margin:0.6rem 0 0; font-size:0.88rem; color:#334155;">Links marked with partner tags may earn this independent site a commission at no extra cost to you. No cookies or tracking scripts run on this site.</p>
+    </section>
+
+    <section class="upgrade-pack">
+      <span class="eyebrow">Free tip now · full sheet in the pack</span>
+      <h2 style="margin:0.45rem 0 0.4rem;">Family Comms & Check-In Plan</h2>
+      <p style="margin:0;"><strong>Free tip:</strong> pre-agree a PMR446 channel and CTCSS code, and check in for 5 minutes at the top of each hour so the batteries last.</p>
+      <p style="margin:0.55rem 0 0;">The expanded printable <strong>Family Comms & Check-In Plan</strong> sits inside the future £4.99 Complete UK Home Resilience & Energy Pack, with space for channels, node names and a paper map.</p>
+      <!-- TODO: Replace with Gumroad / Lemon Squeezy / Stripe Payment Link -->
+      <p style="margin:0.7rem 0 0;"><a class="btn" href="resources.html#resilience-pack">See the £4.99 pack</a> <span style="margin-left:0.35rem; font-size:0.85rem; color:#64748b;">Coming soon · no tracking</span></p>
+    </section>
+
+    <!-- TODO: Optional fixed-fee Sponsored Partner slot — specialist UK radio/comms shop -->
+    <!--
+    <section class="card sponsored-slot">
+      <span class="eyebrow">Sponsored</span>
+      <h2>UK specialist radio and mesh shop</h2>
+      <p>Clearly labelled partner. No tracking pixels.</p>
+    </section>
+    -->
+
+    <section class="g-pack">
+      <span class="eyebrow">Back to the 72-hour list</span>
+      <h2 style="margin:0.4rem 0 0.4rem;">Keep this inside the Be Ready window</h2>
+      <p style="margin:0;">Radios and mesh nodes are extras. The free checklist still covers light, water, food, paper numbers and a wind-up radio first.</p>
+      <p style="margin:0.7rem 0 0;"><a class="btn" href="readiness.html#comms">Return to the Be Ready checklist</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>checkmyhomepower.co.uk · Informational only — follow official Be Ready advice</span>
+    <a href="index.html">Home</a> · <a href="readiness.html">Be Ready</a> · <a href="privacy.html">Privacy</a>
+  </footer>
+</body>
+</html>
