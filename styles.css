@@ -773,6 +773,82 @@ details > div { padding: 0.8rem 1rem; }
 .readiness-page .note-card ul { margin: 0; padding-left: 1.1rem; }
 .readiness-page .note-card li { margin: 0.3rem 0; font-size: 0.88rem; font-weight: 400; color: #14201c; }
 
+/* HM Government Be Ready trust banner */
+.gov-trust {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.25rem;
+  background: #0b0c0c;
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  margin: 0 0 1.25rem;
+  border-left: 6px solid #1d70b8;
+}
+.gov-mark {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex: 0 0 auto;
+}
+.gov-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b1b4b6;
+}
+.gov-copy { flex: 1 1 220px; min-width: 0; }
+.gov-copy strong {
+  display: block;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 0.15rem;
+}
+.gov-copy p { margin: 0; font-size: 0.88rem; color: #d8d8d8; line-height: 1.45; }
+.gov-cta {
+  display: inline-block;
+  background: #1d70b8;
+  color: #ffffff !important;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.65rem 0.95rem;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.gov-cta:hover { background: #003078; }
+.gov-cta:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+
+.official-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+}
+.official-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #ffffff;
+  border: 1px solid #d4ded9;
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #115e59;
+}
+.official-links a:hover { background: #e6f4f1; }
+
+.readiness-page .g-hero { margin-bottom: 0.9rem; }
+.readiness-page .card img,
+.readiness-page .g-pack img {
+  border-radius: 10px;
+}
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }
