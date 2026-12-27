@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local flyer progress tracker — private desk sheet</title>
+  <style>
+    :root { --teal:#0f5c52; --slate:#0f172a; --gov:#1d70b8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; color: var(--slate); background: #e8eeec; }
+    .no-print { background: #0f5c52; color: #fff; padding: 10px 16px; }
+    .no-print button { background: #fff; color: #0f5c52; border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 700; cursor: pointer; }
+    .sheet { width: 277mm; min-height: 190mm; margin: 16px auto; background: #fff; padding: 12mm; box-shadow: 0 8px 24px rgba(15,23,42,0.12); }
+    h1 { font-size: 1.25rem; margin: 0 0 4px; }
+    p.lead { margin: 0 0 10px; font-size: 0.88rem; color: #334155; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
+    th, td { border: 1px solid #cbd5e1; padding: 6px 5px; text-align: left; vertical-align: top; }
+    th { background: #f1f5f9; color: var(--teal); font-weight: 700; }
+    td { height: 28px; }
+    .check { margin-top: 12px; border: 1px solid #c5d6ea; border-left: 5px solid var(--gov); background: #f3f6fb; border-radius: 8px; padding: 8px 10px; font-size: 0.78rem; }
+    .check strong { color: var(--gov); }
+    @page { size: A4 landscape; margin: 12mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+      .sheet { width: auto; min-height: auto; margin: 0; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print">
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+  <main class="sheet">
+    <h1>Local flyer progress tracker</h1>
+    <p class="lead">Private desk sheet for Plymouth noticeboards and offline tests. Not linked from the public site.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Batch Code</th>
+          <th>Location / Board</th>
+          <th>Date Placed</th>
+          <th>Flyers Left</th>
+          <th>QR Link / ?src= Tag</th>
+          <th>Permission Asked? (Y/N)</th>
+          <th>Notes / Restock Date</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>PL-01</td><td>Supermarket</td><td></td><td></td><td>?src=plymouth-shop</td><td></td><td></td></tr>
+        <tr><td>PL-02</td><td>Library</td><td></td><td></td><td>?src=plymouth-lib</td><td></td><td></td></tr>
+        <tr><td>PL-03</td><td>Café</td><td></td><td></td><td>?src=plymouth-cafe</td><td></td><td></td></tr>
+        <tr><td></td><td>Flat block</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <div class="check">
+      <strong>Zero-tracking check.</strong>
+      <code>?src=</code> tags such as <code>?src=plymouth-lib</code>, <code>?src=plymouth-cafe</code> and <code>?src=plymouth-shop</code> appear only in static server or CDN request logs. They add no cookies and no analytics scripts to the site.
+    </div>
+  </main>
+</body>
+</html>

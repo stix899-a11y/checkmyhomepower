@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plymouth community flyer — Free UK 72-Hour Power Cut Checklist</title>
+  <style>
+    :root { --teal:#0f5c52; --slate:#0f172a; --gov:#1d70b8; --paper:#ffffff; --ink:#0f172a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; color: var(--ink); background: #e8eeec; }
+    .no-print { background: #0f5c52; color: #fff; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .no-print button { background: #fff; color: #0f5c52; border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 700; cursor: pointer; }
+    .no-print span { font-size: 0.85rem; }
+    .sheet { width: 148mm; min-height: 210mm; margin: 16px auto; background: var(--paper); padding: 10mm; box-shadow: 0 8px 24px rgba(15,23,42,0.12); display: flex; flex-direction: column; }
+    header { border-bottom: 3px solid var(--teal); padding-bottom: 6px; margin-bottom: 8px; }
+    h1 { font-size: 1.22rem; line-height: 1.2; margin: 0 0 4px; color: var(--slate); }
+    .sub { margin: 0; color: #334155; font-size: 0.88rem; }
+    ul { list-style: none; margin: 10px 0; padding: 0; }
+    li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; align-items: start; margin: 7px 0; font-size: 0.86rem; }
+    .qr-row { display: flex; gap: 10px; align-items: center; margin-top: auto; padding-top: 10px; }
+    #qr-slot { width: 92px; height: 92px; border: 2px solid var(--slate); border-radius: 6px; display: grid; place-items: center; flex-shrink: 0; background: #fff; }
+    .qr-note strong { display: block; font-size: 0.95rem; color: var(--teal); }
+    .qr-note p { margin: 2px 0 0; font-size: 0.78rem; color: #334155; }
+    footer { margin-top: 10px; display: flex; justify-content: space-between; align-items: end; border-top: 1px solid #cbd5e1; padding-top: 6px; font-size: 0.68rem; color: #475569; }
+    .batch { font-weight: 700; letter-spacing: 0.04em; color: var(--gov); }
+    @page { size: A5 portrait; margin: 10mm; }
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #fff; }
+      .sheet { width: auto; min-height: auto; margin: 0; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print">
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    <span>Print 2-up on A4 and slice down the middle for cheap half-price flyers.</span>
+  </div>
+  <main class="sheet">
+    <header>
+      <h1>Free UK 72-Hour Power Cut Checklist & Home Energy Check</h1>
+      <p class="sub">Independent, plain-English checks for flats, terraces and homes in Plymouth.</p>
+    </header>
+    <ul>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f5c52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/></svg>
+        <span>Check if plug-in solar or battery backup fits your home or flat (GB SI 2026/848).</span>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f5c52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg>
+        <span>Stop winter damp with the right dehumidifier check.</span>
+      </li>
+      <li>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0f5c52" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+        <span>Download a free 1-page A4 emergency card (Be Ready aligned).</span>
+      </li>
+    </ul>
+    <div class="qr-row">
+      <!-- TODO: Swap inline SVG with final QR generated for https://checkmyhomepower.co.uk/?src=plymouth -->
+      <div id="qr-slot" aria-label="QR placeholder">
+        <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+          <rect width="72" height="72" fill="#ffffff"/>
+          <rect x="4" y="4" width="22" height="22" fill="#0f172a"/>
+          <rect x="8" y="8" width="14" height="14" fill="#ffffff"/>
+          <rect x="11" y="11" width="8" height="8" fill="#0f172a"/>
+          <rect x="46" y="4" width="22" height="22" fill="#0f172a"/>
+          <rect x="50" y="8" width="14" height="14" fill="#ffffff"/>
+          <rect x="53" y="11" width="8" height="8" fill="#0f172a"/>
+          <rect x="4" y="46" width="22" height="22" fill="#0f172a"/>
+          <rect x="8" y="50" width="14" height="14" fill="#ffffff"/>
+          <rect x="11" y="53" width="8" height="8" fill="#0f172a"/>
+          <rect x="32" y="8" width="6" height="6" fill="#0f172a"/>
+          <rect x="40" y="8" width="4" height="4" fill="#0f172a"/>
+          <rect x="32" y="32" width="8" height="8" fill="#0f172a"/>
+          <rect x="46" y="32" width="6" height="6" fill="#0f172a"/>
+          <rect x="56" y="40" width="8" height="8" fill="#0f172a"/>
+          <rect x="32" y="48" width="6" height="6" fill="#0f172a"/>
+          <rect x="42" y="50" width="8" height="4" fill="#0f172a"/>
+          <rect x="52" y="56" width="12" height="6" fill="#0f172a"/>
+          <rect x="32" y="60" width="10" height="6" fill="#0f172a"/>
+        </svg>
+      </div>
+      <div class="qr-note">
+        <strong>checkmyhomepower.co.uk</strong>
+        <p>Scan for free checklists & checks — no sign-up, no email needed.</p>
+      </div>
+    </div>
+    <footer>
+      <span>Independent UK guide · Zero tracking · Ad-free · Aligned to UK Be Ready guidance</span>
+      <span class="batch">PL-01</span>
+    </footer>
+  </main>
+</body>
+</html>
