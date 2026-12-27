@@ -774,80 +774,98 @@ details > div { padding: 0.8rem 1rem; }
 .readiness-page .note-card li { margin: 0.3rem 0; font-size: 0.88rem; font-weight: 400; color: #14201c; }
 
 /* HM Government Be Ready trust banner */
-.gov-trust {
+.readiness-page .gov-trust {
+  background: #f3f6fb;
+  border: 1px solid #c5d6ea;
+  border-left: 6px solid #1d70b8;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin: 20px 0;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+.readiness-page .gov-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1rem 1.25rem;
-  background: #0b0c0c;
-  color: #ffffff;
-  border-radius: 14px;
-  padding: 1rem 1.15rem;
-  margin: 0 0 1.25rem;
-  border-left: 6px solid #1d70b8;
+  justify-content: space-between;
+  gap: 16px;
 }
-.gov-mark {
+.readiness-page .gov-brand {
   display: flex;
-  align-items: center;
-  gap: 0.55rem;
-  flex: 0 0 auto;
+  align-items: flex-start;
+  gap: 14px;
+  flex: 1 1 280px;
+  min-width: 0;
 }
-.gov-kicker {
+.readiness-page .gov-badge {
+  background: #1d70b8;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.readiness-page .gov-badge svg { display: block; }
+.readiness-page .gov-copy { min-width: 0; }
+.readiness-page .gov-eyebrow {
+  display: block;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #b1b4b6;
+  color: #1d70b8;
 }
-.gov-copy { flex: 1 1 220px; min-width: 0; }
-.gov-copy strong {
+.readiness-page .gov-copy strong {
   display: block;
   font-size: 1.15rem;
+  font-weight: 700;
+  color: #0b0c0c;
+  margin: 2px 0 4px;
   letter-spacing: -0.02em;
-  color: #ffffff;
-  margin-bottom: 0.15rem;
 }
-.gov-copy p { margin: 0; font-size: 0.88rem; color: #d8d8d8; line-height: 1.45; }
-.gov-cta {
-  display: inline-block;
+.readiness-page .gov-copy p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: #334155;
+  max-width: 60ch;
+}
+.readiness-page .gov-cta {
   background: #1d70b8;
   color: #ffffff !important;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 0.9rem;
-  padding: 0.65rem 0.95rem;
-  border-radius: 6px;
-  white-space: nowrap;
-}
-.gov-cta:hover { background: #003078; }
-.gov-cta:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
-
-.official-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0 0 1.25rem;
-}
-.official-links a {
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: 11px 18px;
+  border-radius: 8px;
+  text-decoration: none !important;
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.readiness-page .gov-cta:hover { background: #003078; }
+.readiness-page .gov-cta:focus-visible { outline: 3px solid #1d70b8; outline-offset: 2px; }
+.readiness-page .official-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+}
+.readiness-page .official-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   background: #ffffff;
-  border: 1px solid #d4ded9;
+  border: 1px solid #c5d6ea;
   border-radius: 999px;
-  padding: 0.4rem 0.75rem;
-  text-decoration: none;
+  padding: 7px 12px;
+  text-decoration: none !important;
   font-weight: 600;
-  font-size: 0.85rem;
-  color: #115e59;
+  font-size: 0.84rem;
+  color: #1d70b8;
 }
-.official-links a:hover { background: #e6f4f1; }
-
-.readiness-page .g-hero { margin-bottom: 0.9rem; }
-.readiness-page .card img,
-.readiness-page .g-pack img {
-  border-radius: 10px;
-}
+.readiness-page .official-links a:hover { background: #e8f1fa; }
 
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
