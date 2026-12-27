@@ -1096,6 +1096,11 @@ details > div { padding: 0.8rem 1rem; }
   details summary { overflow-wrap: anywhere; }
 }
 
+.triage-grid { display: grid; grid-template-columns: 1fr; gap: 0.8rem; }
+.triage-grid .revenue-card { display: flex; flex-direction: column; gap: 0.45rem; }
+.triage-grid .revenue-card .btn { margin-top: auto; align-self: flex-start; }
+@media (min-width: 760px) { .triage-grid { grid-template-columns: repeat(3, 1fr); } }
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }
