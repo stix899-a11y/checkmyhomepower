@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://checkmyhomepower.co.uk/readiness.html">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="readiness-page">
   <header class="site-header">
     <div class="nav-wrap">
       <div class="header-top">
@@ -56,78 +56,86 @@
     <section class="card">
       <h2>Tick what you already have</h2>
       <p>The boxes are ordinary HTML checkboxes. Nothing is saved, sent or stored — they reset when you leave the page. No cookies, no account.</p>
-      <p style="margin:0; font-size:0.9rem; color:#64748B;">Aligned to official Be Ready guidance. Indicative only — follow current advice on the government site if it changes.</p>
+      <p style="margin:0 0 0.7rem; font-size:0.9rem; color:#64748B;">Aligned to official Be Ready guidance. Indicative only — follow current advice on the government site if it changes.</p>
+      <nav class="jump-pills" aria-label="Checklist categories">
+        <a href="#light">Light &amp; warmth</a>
+        <a href="#comms">Comms &amp; power</a>
+        <a href="#water">Water &amp; food</a>
+        <a href="#health">Health &amp; docs</a>
+        <a href="#contacts">Contacts</a>
+        <a href="#field-notes">Field notes</a>
+      </nav>
     </section>
 
-    <section class="card">
+    <section class="card" id="light">
       <div class="section-head">
         <span class="section-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12c.5.5 1 1.5 1 2h6c0-.5.5-1.5 1-2a7 7 0 0 0-4-12z"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12c.5.5 1 1.5 1 2h6c0-.5.5-1.5 1-2a7 7 0 0 0-4-12z"/></svg>
         </span>
         <h2>Light &amp; warmth</h2>
       </div>
       <!-- REPLACE_WITH_AFFILIATE_URL_TORCH -->
-      <ul class="check-list">
-        <li><label class="check-item"><input type="checkbox"><span>Torch and spare batteries (safer than candles)</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Extra batteries stored somewhere you can find in the dark</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Blankets, sleeping bags and warm layers</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>A plan to stay in one room to keep heat in</span></label></li>
-      </ul>
+      <div class="checklist">
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Torch and spare batteries (safer than candles)</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Extra batteries stored somewhere you can find in the dark</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Blankets, sleeping bags and warm layers</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">A plan to stay in one room to keep heat in</span></label>
+      </div>
     </section>
 
-    <section class="card">
+    <section class="card" id="comms">
       <div class="section-head">
         <span class="section-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 11h4"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 11h4"/></svg>
         </span>
         <h2>Comms &amp; power</h2>
       </div>
       <!-- REPLACE_WITH_AFFILIATE_URL_RADIO -->
       <!-- REPLACE_WITH_AFFILIATE_URL_POWERBANK -->
-      <ul class="check-list">
-        <li><label class="check-item"><input type="checkbox"><span>Battery or wind-up FM radio, with your local BBC Radio frequency written down</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Charged power bank for phones (or a portable power station for a longer outage)</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Written emergency phone numbers (paper, not only in your phone)</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Phones charged before bad weather, with a spare cable</span></label></li>
-      </ul>
+      <div class="checklist">
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Battery or wind-up FM radio, with your local BBC Radio frequency written down</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Charged power bank for phones (or a portable power station for a longer outage)</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Written emergency phone numbers (paper, not only in your phone)</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Phones charged before bad weather, with a spare cable</span></label>
+      </div>
       <p style="margin:0.6rem 0 0; font-size:0.9rem;">For a longer outage, size a power bank or portable power station with the free <a href="backup.html">Backup Power Sizing Calculator</a>.</p>
     </section>
 
-    <section class="card">
+    <section class="card" id="water">
       <div class="section-head">
         <span class="section-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 3-6 5-9z"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 3-6 5-9z"/></svg>
         </span>
         <h2>Water &amp; food</h2>
       </div>
-      <ul class="check-list">
-        <li><label class="check-item"><input type="checkbox"><span>3 litres of drinking water per person per day for 3 days (9 litres each)</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Extra water for pets, and a way to flush a toilet if the supply is off</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>3 days of non-perishable, no-cook food</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Manual tin opener (not an electric one)</span></label></li>
-      </ul>
+      <div class="checklist">
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">3 litres of drinking water per person per day for 3 days (9 litres each)</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Extra water for pets, and a way to flush a toilet if the supply is off</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">3 days of non-perishable, no-cook food</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Manual tin opener (not an electric one)</span></label>
+      </div>
     </section>
 
-    <section class="card">
+    <section class="card" id="health">
       <div class="section-head">
         <span class="section-icon amber" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
         </span>
         <h2>Health, money &amp; documents</h2>
       </div>
-      <ul class="check-list">
-        <li><label class="check-item"><input type="checkbox"><span>First aid kit</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Reminder to request a 5-day repeat prescription before it runs out</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Some cash in coins and notes (card machines may not work)</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Printed copies of IDs, insurance and any medical instructions</span></label></li>
-        <li><label class="check-item"><input type="checkbox"><span>Hygiene items: wet wipes, hand sanitiser, nappies or sanitary products if needed</span></label></li>
-      </ul>
+      <div class="checklist">
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">First aid kit</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Reminder to request a 5-day repeat prescription before it runs out</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Some cash in coins and notes (card machines may not work)</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Printed copies of IDs, insurance and any medical instructions</span></label>
+        <label class="check-row"><input type="checkbox"><span class="check-box-ui" aria-hidden="true"></span><span class="check-text">Hygiene items: wet wipes, hand sanitiser, nappies or sanitary products if needed</span></label>
+      </div>
     </section>
 
-    <section class="card">
+    <section class="card" id="contacts">
       <div class="section-head">
         <span class="section-icon amber" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
         </span>
         <h2>Official UK safety and emergency contacts</h2>
       </div>
@@ -144,6 +152,68 @@
         <strong>Carbon monoxide</strong>
         <p style="margin:0.3rem 0 0;">Never use barbecues, camping stoves or fuel generators indoors, or in a garage or enclosed porch. They produce carbon monoxide, which you cannot see or smell.</p>
       </div>
+    </section>
+
+    <section class="card" id="field-notes">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </span>
+        <h2>Field Notes &amp; Lesser-Known Resilience</h2>
+      </div>
+      <p style="margin:0 0 0.8rem; font-size:0.9rem; color:#64748B;">Indicative field notes — verify manufacturer specs and UK safety guidance. Not a substitute for official Be Ready advice.</p>
+      <div class="notes-grid">
+        <article class="note-card">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 0 1 16 0"/><path d="M8 11a4 4 0 0 1 8 0"/><circle cx="12" cy="11" r="1"/><path d="M12 12v6"/></svg>
+            Low-Tech Makes &amp; Kitchen Hacks
+          </h3>
+          <ul>
+            <li>Haybox / thermal cooking: bring a pot to the boil, then pack it in blankets or a box of insulation to finish the meal without power.</li>
+            <li>Freezer coin or cup check: a frozen coin on top of a cup of ice tells you if the freezer thawed while you were out.</li>
+            <li>Fridge bottom-shelf thermal mass: group bottles of water on the lowest shelf so the cold lasts longer after the compressor stops.</li>
+            <li>Keep a manual can opener and a non-electric jar opener. Electric ones are useless in a cut.</li>
+          </ul>
+        </article>
+
+        <article class="note-card">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/></svg>
+            Power, Comms &amp; Smart-Home Edge Cases
+          </h3>
+          <ul>
+            <li>Broadband / ONT: some optical network terminals need a small continuous supply. A power bank or power station can keep the router alive where the kit supports it.</li>
+            <li>Mobile masts: 4G/5G data often congests first. SMS and short texts usually get through longer than apps and video.</li>
+            <li>Flats: smart locks and video intercoms fail when the building or flat loses power. Keep a physical key and a written entry plan.</li>
+            <li>Inverter idle draw: a small battery can empty overnight if the inverter stays on with no load. Switch it off when you are not using it.</li>
+          </ul>
+        </article>
+
+        <article class="note-card">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c2 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 3-6 5-9z"/></svg>
+            Water, Plumbing &amp; Damp Quirks
+          </h3>
+          <ul>
+            <li>Greywater toilet flush: a bucket of used washing-up or bath water will flush a toilet if the mains is off. Keep a dedicated bucket.</li>
+            <li>Before winter, tag the main stopcock and any isolation valves so you can find them in the dark or during a freeze.</li>
+            <li>Unheated wardrobes and cupboards can go damp in a long cold snap. A moisture absorber or silica packs can help where a dehumidifier is not practical.</li>
+          </ul>
+        </article>
+
+        <article class="note-card amber">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            What Not to Improvise (UK Safety)
+          </h3>
+          <ul>
+            <li>Carbon monoxide: never use camping stoves, barbecues or fuel generators indoors, in a garage, or in an enclosed porch.</li>
+            <li>Do not daisy-chain extension leads or use unrated adapters. Overloading a circuit is a fire risk.</li>
+            <li>Cold-chain and regular prescriptions: write the medicine name, dose and storage needs on paper. A phone is not a backup if the battery dies.</li>
+          </ul>
+        </article>
+      </div>
+      <p style="margin:0.9rem 0 0; font-size:0.88rem;">Print the free A4 sheets: <a href="downloads/be-ready-72-hour-checklist.html">72-hour checklist</a> · <a href="downloads/emergency-contacts-fridge-card.html">fridge contacts card</a>.</p>
     </section>
 
     <section class="g-pack">
