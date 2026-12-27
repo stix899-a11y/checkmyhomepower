@@ -1116,6 +1116,23 @@ main.container { min-width: 0; overflow-x: clip; }
   .g-stat, .g-tile, .card { min-width: 0; }
 }
 
+/* Guides mobile stack — overrides .comms-table { min-width: 720px } on this page */
+@media (max-width: 900px) {
+  .spoken-answer, #quick-answer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    float: none;
+    margin-left: 0;
+    text-align: left;
+  }
+  #quick-answer .comms-table, .spoken-answer .comms-table {
+    min-width: 0;
+    width: 100%;
+  }
+  .g-hero p, .g-hero h1 { text-align: left; margin-left: 0; float: none; }
+}
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }
