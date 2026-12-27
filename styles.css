@@ -1057,6 +1057,16 @@ details > div { padding: 0.8rem 1rem; }
 .comms-table thead th { background: #f1f5f9; color: #0f5c52; }
 .comms-table tbody th { background: #f8fafc; }
 
+/* Off-grid hub mobile polish */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.comms-table { min-width: 720px; }
+.kit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem; margin-top: 0.8rem; }
+@media (max-width: 640px) {
+  .kit-grid { grid-template-columns: 1fr; }
+  .comms-table { font-size: 0.8rem; }
+  .kit-grid .revenue-card img { max-height: 180px; object-fit: cover; }
+}
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }
