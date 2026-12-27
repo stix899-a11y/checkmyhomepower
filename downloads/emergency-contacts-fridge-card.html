@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Household Emergency Contacts &amp; Safety Card</title>
+  <style>
+    :root { --teal: #115e59; --ink: #14201c; --muted: #4b5d56; --line: #d4ded9; --amber-bg: #fef3c7; --amber: #b45309; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: #f6f8f7; }
+    .sheet { max-width: 210mm; margin: 1rem auto; background: #fff; padding: 12mm; border: 1px solid var(--line); }
+    header { display: flex; align-items: center; gap: 0.7rem; border-bottom: 3px solid var(--teal); padding-bottom: 0.45rem; margin-bottom: 0.6rem; }
+    h1 { margin: 0; font-size: 1.25rem; color: var(--teal); letter-spacing: -0.02em; line-height: 1.15; }
+    .sub { margin: 0.12rem 0 0; font-size: 0.75rem; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem 1rem; }
+    .field { margin: 0.28rem 0; }
+    .field strong { display: block; font-size: 0.75rem; color: var(--teal); margin-bottom: 0.15rem; }
+    .line { border-bottom: 1px solid #94a3b8; height: 1.15rem; }
+    .official { background: var(--amber-bg); border-left: 5px solid var(--amber); border-radius: 6px; padding: 0.5rem 0.7rem; margin-top: 0.65rem; }
+    .official h2 { margin: 0 0 0.3rem; font-size: 0.85rem; color: #78350f; }
+    .official ul { margin: 0; padding-left: 1rem; font-size: 0.78rem; color: #78350f; }
+    .official li { margin: 0.15rem 0; }
+    .warn { margin: 0.55rem 0 0; font-size: 0.75rem; color: #78350f; }
+    footer { margin-top: 0.65rem; border-top: 1px solid var(--line); padding-top: 0.35rem; font-size: 0.7rem; color: var(--muted); display: flex; justify-content: space-between; }
+    .screen-note { text-align: center; margin: 0.6rem auto 0; max-width: 210mm; font-size: 0.85rem; color: var(--muted); }
+    .screen-note a { color: var(--teal); }
+    @page { size: A4; margin: 12mm; }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; border: 0; max-width: none; padding: 0; }
+      .screen-note { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#115e59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+      <div>
+        <h1>UK Household Emergency Contacts &amp; Safety Card</h1>
+        <p class="sub">Fill in, print, and keep on the fridge. Paper still works when the power is off.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="field"><strong>Local BBC Radio frequency (FM / AM)</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>Electricity distributor / MPAN note</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>Energy supplier phone</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>Water supplier phone</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>Priority Services Register (PSR) status</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>GP / Pharmacy</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>Trusted neighbour or family member</strong><div class="line"></div><div class="line"></div></div>
+      <div class="field"><strong>Other useful number</strong><div class="line"></div><div class="line"></div></div>
+    </div>
+
+    <div class="official">
+      <h2>Fixed official numbers</h2>
+      <ul>
+        <li><strong>Immediate danger:</strong> 999</li>
+        <li><strong>Power cut (England, Scotland, Wales):</strong> 105 (free) or powercut105.com</li>
+        <li><strong>Gas emergency or suspected carbon monoxide:</strong> 0800 111 999</li>
+        <li><strong>Priority Services Register:</strong> free extra support for eligible households (pension age, children under 5, medical equipment, disabilities). Ask your energy supplier or water company to join.</li>
+      </ul>
+      <p class="warn">Never use barbecues, camping stoves or fuel generators indoors, or in a garage or enclosed porch. They produce carbon monoxide, which you cannot see or smell.</p>
+    </div>
+
+    <footer>
+      <span>checkmyhomepower.co.uk</span>
+      <span>Informational only — follow official Be Ready advice.</span>
+    </footer>
+  </article>
+  <p class="screen-note">Open this page and choose Print → Save as PDF for a single A4 sheet. <a href="../readiness.html">Back to the Be Ready checklist</a>.</p>
+</body>
+</html>

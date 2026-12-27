@@ -31,6 +31,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://checkmyhomepower.co.uk/downloads/be-ready-72-hour-checklist.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://checkmyhomepower.co.uk/downloads/emergency-contacts-fridge-card.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://checkmyhomepower.co.uk/faq.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
