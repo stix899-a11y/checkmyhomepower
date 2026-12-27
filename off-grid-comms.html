@@ -136,7 +136,7 @@
     <section class="card" id="kit">
       <img src="assets/comms-full-kit.jpg" alt="Household communications kit: walkie-talkies, a mesh node, batteries, a power bank and a wind-up radio" style="width:100%; max-width:640px; border-radius:10px; margin:0 0 0.8rem; aspect-ratio:16/9; object-fit:cover;">
       <h2>Hardware shortlist</h2>
-      <p>Four roles. Examples only. Confirm the exact model is UK-legal and on the correct band. No live retailer links yet.</p>
+      <p>Four family roles. Examples only — verify the 868 MHz SKU before you buy. UK stockists and VAT-inclusive prices change, so none are listed here. No live retailer links yet.</p>
       <div class="kit-grid">
         <article class="revenue-card">
           <img src="assets/comms-street-checkin.jpg" alt="Two neighbours checking in with walkie-talkies outside a UK terrace" style="width:100%; border-radius:8px; margin:0 0 0.5rem; aspect-ratio:3/2; object-fit:cover;">
@@ -150,16 +150,16 @@
         <article class="revenue-card">
           <img src="assets/comms-node-phone.jpg" alt="Small mesh radio node beside a phone on a kitchen table" style="width:100%; border-radius:8px; margin:0 0 0.5rem; aspect-ratio:4/3; object-fit:cover;">
           <span class="pill">Ofcom IR2030 EU_868 only — never US_915</span>
-          <h3>UK EU_868 pocket and desk nodes</h3>
-          <p>A pocket node or a desk board for off-grid text and GPS hops. Set the region to EU_868 before first power-on.</p>
+          <h3>Handheld and e-paper mesh nodes</h3>
+          <p>Examples only, and only if the SKU is 868 MHz: Elecrow ThinkNode M1 (nRF52840, GPS, e-paper) and ThinkNode M5 (ESP32-S3, GPS, e-paper), or a pocket card such as the SenseCAP T1000-E or LilyGO T-Echo. The band is a purchase choice, not a firmware toggle.</p>
           <!-- TODO: MESH_EU868_URL -->
           <!-- TODO: Awin / Impact / Direct / Amazon UK fallback -->
           <span class="soon">Pending approval</span>
         </article>
         <article class="revenue-card">
           <span class="pill">UKCA/CE verify</span>
-          <h3>Solar, rooftop relay and enclosure kits</h3>
-          <p>A node in a window or loft beats a more powerful one in a pocket. Elevation matters more than wattage.</p>
+          <h3>Home, loft and solar relay nodes</h3>
+          <p>A low-power enclosed node (RAK/WisMesh or a Heltec T114-class build) with a tuned 868 MHz antenna. Put it in a window or loft. Height and antenna placement beat transmit power.</p>
           <!-- TODO: RELAY_KIT_URL -->
           <!-- TODO: Awin / Impact / Direct / Amazon UK fallback -->
           <span class="soon">Pending approval</span>
@@ -174,6 +174,16 @@
         </article>
       </div>
       <p style="margin:0.7rem 0 0; font-size:0.88rem; color:#334155;">Partner links may earn a commission at no extra cost to you. No cookies or tracking scripts run on this site.</p>
+      <details style="margin-top:0.9rem;">
+        <summary>Tinkerers and telemetry only — not a family blackout kit</summary>
+        <div>
+          <p style="margin:0.5rem 0 0;">Bare boards and LoRaWAN or sensor modules, such as a Heltec V3, a DFRobot Gravity 868 MHz module or a Waveshare Core1262-868M, are for people who already build and flash hardware. They are not a ready family check-in kit.</p>
+        </div>
+      </details>
+      <aside class="g-warn" role="note" style="margin-top:0.9rem;">
+        <strong>UK legal and setup.</strong> The band is a physical purchase, not a setting you can safely flip later. Buy <code>EU_868</code> only: Ofcom IR2030 / ETSI EN 300 220, 869.40–869.65 MHz, up to 500 mW ERP, 10% duty cycle. Never <code>US_915</code> in the UK. Set a private channel key and change any default Bluetooth PIN. Meshtastic and MeshCore are not interchangeable on air. A mesh is not a replacement for 999.
+      </aside>
+      <p style="margin:0.6rem 0 0;">Skip the setup guesswork with the printable sheets: <a href="downloads/uk-resilience-comms-pack-a4.html">£4.99 pack sample</a>.</p>
     </section>
 
     <section class="upgrade-pack" id="pack-funnel">
