@@ -1088,6 +1088,14 @@ details > div { padding: 0.8rem 1rem; }
 .band-card .btn { margin-top: auto; align-self: flex-start; }
 @media (max-width: 640px) { .band-grid { grid-template-columns: 1fr; } }
 
+/* Comms hub mobile spacing */
+@media (max-width: 412px) {
+  .kit-grid { gap: 0.7rem; }
+  .revenue-card { padding: 0.85rem; }
+  .revenue-card img { max-height: 160px; }
+  details summary { overflow-wrap: anywhere; }
+}
+
 /* ===== Forced matrix switch (high specificity, last in file) ===== */
 #matrix.card .guide-matrix-wrap .guide-matrix-table { display: block; }
 #matrix.card .guide-matrix-wrap .guide-matrix-cards { display: none; }
